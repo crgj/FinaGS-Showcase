@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#100e18" />
+    <meta
+      name="description"
+      content="FinaGS — interactive Gaussian splat gallery"
+    />
+    <title>FinaGS · Spatial Gallery</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./typography.css" />
+    <link rel="stylesheet" href="./profile.css" />
+    <link rel="stylesheet" href="./album-scroller.css" />
+    <link rel="stylesheet" href="./scene-loading.css" />
+    <link rel="stylesheet" href="./site-info.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="glow purple"></div>
+      <div class="glow orange"></div>
+      <div class="grain"></div>
+      <canvas id="particles"></canvas>
+    </div>
+    <header>
+      <button class="brand" id="technology-open" type="button" aria-haspopup="dialog">Fina<span>GS</span><i></i></button>
+      <nav>
+        <span class="technology-caption"><strong data-i18n="technologySlogan">从 AI 影像，到可探索的三维</strong><small>AIGC × 3D Gaussian Splatting</small></span>
+      </nav>
+      <div class="languages" role="group" aria-label="Language">
+        <button data-lang="zh" lang="zh">中文</button
+        ><button data-lang="en" lang="en">EN</button
+        ><button data-lang="ja" lang="ja">日本語</button
+        ><button data-lang="ko" lang="ko">한국어</button>
+      </div>
+    </header>
+    <main>
+      <section class="stage" id="stage">
+        <div class="stage-copy">
+          <div class="eyebrow">THE SPATIAL COLLECTION</div>
+          <h1 id="hero-title">Form.<br />Light.<br /><em>Presence.</em></h1>
+          <p id="hero-description" data-i18n="intro">
+            影像凝结为空间，细节在转动间浮现。
+          </p>
+          <div class="scene-label">
+            <span id="scene-number">FINAGS</span><span>GAUSSIAN SPLATTING</span>
+          </div>
+          <section id="person-contributions" hidden>
+            <h2 data-i18n="contributions">成就</h2>
+            <ul id="contribution-list"></ul>
+          </section>
+          <button id="profile-open" data-i18n="readProfile" hidden>
+            人物事迹与资料
+          </button>
+        </div>
+        <section id="viewer" hidden aria-label="3D viewer">
+          <canvas id="canvas" aria-label="3D Gaussian scene"></canvas>
+          <div class="viewer-top">
+            <span id="scene-title"></span
+            ><button id="share" data-i18n="share">分享场景</button>
+          </div>
+          <div id="status" role="status"></div>
+          <div class="viewer-bottom">
+            <span data-i18n="controls">拖动旋转 / 滚轮缩放 / 右键平移</span>
+            <div>
+              <button id="rotate" aria-pressed="false" data-i18n="rotate">
+                自动旋转</button
+              ><button id="edge" data-i18n="edge" aria-pressed="true">
+                边缘渐隐</button
+              ><button id="reset" data-i18n="reset">重置视角</button
+              ><button id="fullscreen" data-i18n="fullscreen">全屏</button>
+            </div>
+          </div>
+        </section>
+        <div class="stage-empty" id="stage-empty">
+          <div class="wire-sphere"></div>
+          <span>YOUR NEXT PERSPECTIVE</span>
+        </div>
+        <section
+          id="collection"
+          class="thumbnail-dock"
+          aria-label="Scene collection"
+        >
+          <div class="dock-heading">
+            <span data-i18n="collection">相册</span>
+            <div class="album-heading-actions">
+              <span id="count"></span>
+              <div class="album-scroll-controls">
+                <button id="album-up" type="button" aria-controls="grid" data-i18n-label="albumUp" aria-label="向上浏览">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 10 4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button id="album-down" type="button" aria-controls="grid" data-i18n-label="albumDown" aria-label="向下浏览">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div id="grid" class="thumbnail-list" role="group" tabindex="0" data-i18n-label="albumBrowse" aria-label="滚轮或拖拽浏览相册"></div>
+          <div id="empty" hidden>
+            <p data-i18n="empty">第一件作品，正在成形。</p>
+          </div>
+          <p id="album-error" role="alert" hidden></p>
+        </section>
+        <div class="stage-caption">
+          <span>FROM IMAGES TO PRESENCE</span
+          ><span>FinaGS / Spatial studies</span>
+        </div>
+      </section>
+    </main>
+    <dialog id="profile-dialog" aria-labelledby="profile-title">
+      <button id="profile-close" data-i18n="close">关闭</button>
+      <div id="profile-body"></div>
+    </dialog>
+    <script type="module" src="./app.js"></script>
+    <script type="module" src="./background.js"></script>
+  </body>
+</html>

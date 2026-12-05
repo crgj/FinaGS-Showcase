@@ -1,0 +1,13 @@
+.scene-loading { position:absolute; inset:0; pointer-events:none; z-index:1; overflow:hidden; }
+.scene-loading[hidden] { display:none; }
+#viewer[aria-busy=true] > #canvas { pointer-events:none; }
+#viewer .scene-loading canvas { position:absolute; inset:0; width:100%; height:100%; }
+.scene-loading-caption { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:min(215px,65%); box-sizing:border-box; padding:15px 18px 12px; border:1px solid #ffffff16; border-radius:14px; background:#201c273d; backdrop-filter:blur(14px); text-align:center; color:#f5edef; font-size:11px; letter-spacing:.05em; text-shadow:0 1px 12px #141119; }
+.scene-loading-label { display:block; margin-bottom:10px; }
+.scene-loading-track { display:block; height:1px; background:#ffffff20; overflow:hidden; }
+.scene-loading-track i { display:block; height:100%; width:0; background:linear-gradient(90deg,#e7c6a4,#eee3f2); box-shadow:0 0 12px #ead4df; transition:width .16s; }
+.scene-loading-detail { display:block; margin-top:9px; opacity:.65; font-size:10px; font-variant-numeric:tabular-nums; }
+.scene-loading[data-phase=prepare] .scene-loading-track i { width:100%; animation:loading-breathe 1.6s ease-in-out infinite; }
+body.edge-fade .scene-loading canvas { mask-image:linear-gradient(#000 61%,transparent 100%); }
+@keyframes loading-breathe { 50% { opacity:.3; } }
+@media(prefers-reduced-motion:reduce) { .scene-loading-track i { transition:none; animation:none!important; } }

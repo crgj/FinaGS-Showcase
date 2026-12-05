@@ -1,0 +1,43 @@
+.thumbnail-dock { max-height: none; --album-row:clamp(40px,9.1dvh,98px); --album-gap:6px; }
+.album-heading-actions { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.album-scroll-controls { display: flex; gap: 4px; }
+.album-scroll-controls button {
+  display: grid; place-items: center; width: 25px; height: 25px; padding: 0;
+  border: 1px solid #ffffff21; border-radius: 50%; background: #19182145;
+  color: #e7dee4; cursor: pointer; transition: background .18s, opacity .18s;
+}
+.album-scroll-controls button:hover { background: #ffffff1c; }
+.album-scroll-controls button:disabled { opacity: .25; cursor: default; }
+.album-scroll-controls svg { width: 13px; height: 13px; pointer-events: none; }
+.thumbnail-list {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: var(--album-row); align-content: start; gap: var(--album-gap);
+  height: calc(3 * var(--album-row) + 2 * var(--album-gap) + 6px); max-height: none;
+  overflow-x: hidden; overflow-y: auto; padding: 3px;
+  scrollbar-width: none; -ms-overflow-style: none; overscroll-behavior: contain;
+  touch-action: pan-y; cursor: grab; user-select: none;
+  mask-image:none;
+}
+.thumbnail-list.is-scrollable { mask-image:linear-gradient(to bottom,transparent,#000 9px,#000 calc(100% - 11px),transparent); }
+.thumbnail-list::-webkit-scrollbar { display: none; }
+.thumbnail-list .thumbnail {
+  display:grid; grid-template-rows:minmax(0,1fr) 17px; box-sizing:border-box; border-radius:6px;
+  min-width: 0; width: auto; cursor: inherit; opacity: var(--album-presence,1);
+  transition: opacity .22s ease, border-color .2s, background .2s;
+}
+.thumbnail-list .thumbnail img,.thumbnail-list .thumbnail .placeholder { width:100%;height:100%;min-height:0;object-fit:contain; }
+.thumbnail-list .thumbnail .thumb-title {padding:1px 3px 2px;font-size:9px;line-height:14px;}
+.thumbnail-list.is-dragging { cursor: grabbing; }
+.thumbnail-list:focus-visible { outline: 1px solid #e9b2cf88; outline-offset: 3px; }
+@media (max-width: 600px) and (max-aspect-ratio: 1/1) {
+  .thumbnail-dock { --album-row:clamp(30px,5.2dvh,52px); --album-gap:4px; max-height:none; }
+  .album-scroll-controls button { width: 22px; height: 22px; }
+}
+@media (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  .thumbnail-dock { --album-row:clamp(26px,9dvh,44px); --album-gap:3px; max-height:none; }
+  .album-scroll-controls button { width: 21px; height: 21px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .album-scroll-controls button { transition: none; }
+  .thumbnail-list .thumbnail { transition: none; }
+}

@@ -1,0 +1,109 @@
+{
+  "schema": 2,
+  "target": {
+    "x": 0.5,
+    "y": 0.415,
+    "height": 0.31
+  },
+  "detector": {
+    "opencv": "4.13.0",
+    "model_sha256": "0f7d4527844eb514d4a4948e822da90fbb16a34a0bbbbc6adc6498747a5aafb0",
+    "secondary_sha256": "7b0c967d9abbdfbde025eb9c786947d151b6426040d07a8f9562ed8fd90724b4"
+  },
+  "scenes": {
+    "imperial-bust": {
+      "face": {
+        "x": 0.4462890625,
+        "y": 0.412109375,
+        "height": 0.322265625
+      },
+      "yaw": -0.06,
+      "method": "frontal",
+      "png_sha256": "8689d8f3b65b859e69f4d6da8c1f9e6a96b0ae87fd366d8a9b4753a91a76fe9d"
+    },
+    "portrait-3208": {
+      "face": {
+        "x": 0.50732421875,
+        "y": 0.24169921875,
+        "height": 0.1943359375
+      },
+      "yaw": -0.3,
+      "method": "frontal",
+      "png_sha256": "3947a1ba76a568c21e2e19a8ed510379cdbbd965c8ac0dae7ede571d37efc0a8"
+    },
+    "portrait-4325": {
+      "face": {
+        "x": 0.48583984375,
+        "y": 0.36474609375,
+        "height": 0.2744140625
+      },
+      "assetSha256": "f76b90dd96fadb8b50419cfe6c323d5a90feb2887a8bf1cb605dab7317e3652d",
+      "yaw": 0.1,
+      "method": "frontal-consensus",
+      "png_sha256": "0b926951ab0bce32d124c0ca96d89507d8372b4eef979287a4047470a701ed3d"
+    },
+    "portrait-5494": {
+      "face": {
+        "x": 0.50830078125,
+        "y": 0.29248046875,
+        "height": 0.2333984375
+      },
+      "yaw": 0,
+      "method": "frontal",
+      "png_sha256": "517b49779b0a9e78a7f922c7bc12d575ddc6547ab91e000482970d33b407323a"
+    },
+    "portrait-7041": {
+      "face": {
+        "x": 0.48486328125,
+        "y": 0.34716796875,
+        "height": 0.3447265625
+      },
+      "yaw": 0.08,
+      "method": "frontal",
+      "png_sha256": "5a1b7635d12c678d7d64183bb16c29a765ad7ea5538d1ebc9d75d3c821842b4a"
+    },
+    "zhou-enlai": {
+      "face": {
+        "x": 0.537109375,
+        "y": 0.208984375,
+        "height": 0.17578125
+      },
+      "yaw": -0.12,
+      "method": "frontal",
+      "png_sha256": "65d8f133ac28a72e28d44101dff5915b6c2318c158bd089d51211e6032983450"
+    },
+    "portrait-8213": {
+      "face": {
+        "x": 0.50732421875,
+        "y": 0.21533203125,
+        "height": 0.2412109375
+      },
+      "assetSha256": "5f7f3a4a5c2a2b0d7f73e44b97c3eb29f18b3d4674debffa3a7095fe51ee3289",
+      "yaw": 0,
+      "method": "frontal",
+      "png_sha256": "56e4e5ccdfc69784612e1335f01ecf5169e7affd03c22ab9501e214ee6ef6202"
+    },
+    "portrait-2861": {
+      "face": {
+        "x": 0.48486328125,
+        "y": 0.29150390625,
+        "height": 0.2705078125
+      },
+      "assetSha256": "ea26dc6b943633df4916661bac3fd0e53ce95318bb5897f1419a3d07a996d700",
+      "yaw": 0,
+      "method": "frontal-consensus",
+      "png_sha256": "b8decf84f91c55fd06eb261335f51bf3f442e22d0e190fde97cda9fa5020a350"
+    },
+    "portrait-liu-yifei": {
+      "face": {
+        "x": 0.5478515625,
+        "y": 0.30078125,
+        "height": 0.29296875
+      },
+      "assetSha256": "0a4d2d7f78511cda989a43b6cef9dc540b1e2fc9dfa07d282e58ff4763e2de1c",
+      "yaw": 0,
+      "method": "frontal-consensus",
+      "png_sha256": "1efe631b0234ddfc95317b608d0994dfea13d5cbc711e8029645611bb6cb5fc5"
+    }
+  }
+}

@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "imperial-bust",
+    "title": "Zhu Yuanzhang · Founder of the Ming",
+    "subtitle": "明太祖 · 朱元璋",
+    "camera": {
+      "up": [
+        -0.010557990780467319,
+        -0.018352579725406826,
+        0.9997758306981132
+      ],
+      "back": [
+        0.6020776355398789,
+        0.7981610808530996,
+        0.021009754737281394
+      ]
+    },
+    "display": {
+      "mode": "bust",
+      "palette": [
+        "#57305d",
+        "#b67948"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0.04
+    },
+    "i18n": {
+      "zh": {
+        "title": "开国雄主 · 朱元璋",
+        "description": "明太祖朱元璋是明朝开国皇帝。本作由 AI 生成的多视角影像重建，以三维高斯呈现面部、冠服与光影细节。这是艺术化演绎，并非历史影像或真人扫描。"
+      },
+      "en": {
+        "title": "Zhu Yuanzhang · Founder of the Ming",
+        "description": "Zhu Yuanzhang, the Hongwu Emperor, founded the Ming dynasty. Reconstructed from AI-generated multiview imagery, this artistic interpretation explores his face, ceremonial dress and light through Gaussian splatting. It is not historical footage or a scan of a real person."
+      },
+      "ja": {
+        "title": "建国の雄 · 朱元璋",
+        "description": "明太祖・朱元璋は明王朝の創始者です。AI生成の多視点映像から再構成し、顔立ち、冠服、光の細部を3Dガウシアンで表現しました。歴史映像や実在人物のスキャンではなく、芸術的な解釈です。"
+      },
+      "ko": {
+        "title": "명나라의 창건자 · 주원장",
+        "description": "명 태조 주원장은 명나라를 세운 황제입니다. AI가 생성한 다중 시점 영상으로 재구성하여 얼굴과 관복, 빛의 디테일을 3D 가우시안으로 표현했습니다. 역사 영상이나 실존 인물 스캔이 아닌 예술적 해석입니다."
+      }
+    },
+    "personId": "zhu-yuanzhang",
+    "birthYear": 1328,
+    "person": {
+      "sources": [
+        {
+          "title": "故宫博物院 · 太祖开国",
+          "url": "https://www.dpm.org.cn/court/event/166593.html"
+        },
+        {
+          "title": "中国国家博物馆 · 古代中国（明清）",
+          "url": "https://www.chnmuseum.cn/portals/0/web/zt/gudai/detail8.html"
+        },
+        {
+          "title": "故宫博物院 · 太祖治国",
+          "url": "https://www.dpm.org.cn/court/event/166625.html"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "明朝开国皇帝。其历史贡献包括国家重建、恢复农业生产和扶助战后民生。",
+          "achievements": [
+            {
+              "title": "1368年建明，重建统一王朝",
+              "detail": "朱元璋建立明朝，推动元末长期战乱后的国家重建，奠定明代政治秩序的基础。"
+            },
+            {
+              "title": "屯田兴水利，恢复战后农业",
+              "detail": "推行垦荒、屯田和水利建设，奖励耕织、劝课农桑，促进遭战乱破坏的农业生产恢复。"
+            },
+            {
+              "title": "制定明初律制，奠定王朝制度",
+              "detail": "主持制定《大明律》，调整明初行政、军事与监察制度，为王朝长期运行形成制度基础。这些改革也强化了皇权；其制度影响与严酷统治应放在历史语境中理解。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "Founder of the Ming dynasty, associated with state reconstruction and the recovery of agriculture and rural livelihoods.",
+          "achievements": [
+            {
+              "title": "Founded the Ming dynasty in 1368",
+              "detail": "Established the Ming dynasty and laid foundations for rebuilding state institutions after the conflicts of the late Yuan era."
+            },
+            {
+              "title": "Rebuilt farming and irrigation after war",
+              "detail": "Promoted land reclamation, agricultural settlements, irrigation and farming to restore production in areas damaged by war."
+            },
+            {
+              "title": "Established early Ming law and institutions",
+              "detail": "Directed the compilation of the Great Ming Code and reforms to administration, military organization and supervision. These shaped Ming institutions while also concentrating imperial power; their legacy includes the costs of harsh rule."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "明王朝の創始者。国家の再建、農業生産の回復、戦乱後の暮らしの再建を進めました。",
+          "achievements": [
+            {
+              "title": "1368年に明を建国、統一王朝を再建",
+              "detail": "明を建国し、元末の長期にわたる戦乱後の国家再建を進め、明代の政治秩序の基礎を築きました。"
+            },
+            {
+              "title": "屯田と水利で戦後の農業を回復",
+              "detail": "開墾、屯田、水利整備を進め、耕作や養蚕を奨励し、戦乱で損なわれた農業生産の回復を図りました。"
+            },
+            {
+              "title": "明初の法と統治制度を整備",
+              "detail": "『大明律』の編纂と行政・軍事・監察制度の整備を進め、明の統治の基礎を形成しました。同時に皇帝権力を集中させた改革でもあり、厳しい統治の影響と併せて歴史的に捉える必要があります。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "명나라를 세우고 국가 재건과 농업 생산 회복, 전란 이후 민생 복구를 추진했습니다.",
+          "achievements": [
+            {
+              "title": "1368년 명 건국과 통일 왕조 재건",
+              "detail": "명나라를 세워 원나라 말기의 오랜 전란 이후 국가 재건을 추진하고 명대 정치 질서의 기틀을 마련했습니다."
+            },
+            {
+              "title": "둔전과 수리 사업으로 전후 농업 회복",
+              "detail": "개간과 둔전, 관개 시설 정비를 추진하고 경작과 양잠을 장려하여 전란으로 훼손된 농업 생산의 회복을 도왔습니다."
+            },
+            {
+              "title": "명 초기 법과 통치 제도 정비",
+              "detail": "《대명률》 편찬과 행정·군사·감찰 제도 정비를 주도해 명 통치의 기반을 만들었습니다. 동시에 황권을 집중시켰으므로 가혹한 통치가 남긴 영향과 함께 역사적 맥락에서 이해해야 합니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "明太祖朱元璋是明朝开国皇帝。本作由 AI 生成的多视角影像重建，以三维高斯呈现面部、冠服与光影细节。这是艺术化演绎，并非历史影像或真人扫描。",
+    "file": "sog/imperial-bust.sog",
+    "assetBytes": 3057407,
+    "assetSha256": "fd7e046def881387557342f25bb78ddc4de0f8a93e1179cea54aca0aae5be434",
+    "poster": "sog/imperial-bust.png",
+    "posterSha256": "53a6ac7aa086329887eb3291453feb5612fc6be57b268c99f0901bb8da3bca30"
+  },
+  {
+    "id": "portrait-8213",
+    "title": "Mei Lanfang · Master of Peking Opera",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        0.2945204733310999,
+        0.7984965277352767,
+        0.525034271246679
+      ],
+      "back": [
+        0.09130075715676178,
+        -0.5704007560966134,
+        0.8162763926434562
+      ],
+      "fov": 13.332206847148562,
+      "distance": 8.780675545494251,
+      "target": [
+        0.001012587701873402,
+        0.05520336713696938,
+        0.03846196290016746
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "palette": [
+        "#33293f",
+        "#ab826e"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0
+    },
+    "i18n": {
+      "zh": {
+        "title": "梨园宗师 · 梅兰芳",
+        "description": "向京剧艺术家梅兰芳致敬的民国西装肖像。由用户指定的AI生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。"
+      },
+      "en": {
+        "title": "Mei Lanfang · Master of Peking Opera",
+        "description": "A suit portrait honoring Peking opera artist Mei Lanfang. Reconstructed from the supplied AI-generated multiview video; an artistic interpretation, not a scan or historical footage."
+      },
+      "ja": {
+        "title": "京劇の巨匠 · 梅蘭芳",
+        "description": "京劇芸術家・梅蘭芳に捧げるスーツ姿の肖像。指定のAI生成多視点映像から再構成した芸術的解釈で、本人のスキャンや歴史映像ではありません。"
+      },
+      "ko": {
+        "title": "경극의 거장 · 메이란팡",
+        "description": "경극 예술가 메이란팡에게 바치는 정장 초상입니다. 지정된 AI 생성 다중 시점 영상의 예술적 재구성이며 본인 스캔이나 역사 영상이 아닙니다."
+      }
+    },
+    "personId": "mei-lanfang",
+    "birthYear": 1894,
+    "person": {
+      "sources": [
+        {
+          "title": "故宫博物院 · 梅兰芳生平与梅派艺术",
+          "url": "https://www.dpm.org.cn/lemmas/241202.html"
+        },
+        {
+          "title": "文化和旅游部 · 梅兰芳访美与京剧传播",
+          "url": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/zsdw/202502/t20250228_958640.html"
+        },
+        {
+          "title": "人民网党史频道 · 梅家与蓄须明志",
+          "url": "https://dangshi.people.com.cn/n/2013/1021/c85037-23273103.html"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "京剧表演艺术家、梅派艺术创立者，以舞台革新、文化交流与民族气节留下深远影响。",
+          "achievements": [
+            {
+              "title": "创立梅派，革新京剧旦角艺术",
+              "detail": "在唱腔、身段、舞蹈、服饰和舞台呈现上融会创新，形成梅派表演风格。《贵妃醉酒》《霸王别姬》等代表剧目，使京剧旦角的艺术表现力与审美影响得到拓展。"
+            },
+            {
+              "title": "海外演出，让世界认识中国戏曲",
+              "detail": "赴日本、美国、苏联等国演出交流，1930年访美是其中的重要事件。通过舞台演出和对戏曲程式的介绍，增进海外观众对中国表演艺术的理解。"
+            },
+            {
+              "title": "蓄须明志，拒为侵略者登台",
+              "detail": "抗日战争时期停止演出、蓄须明志，拒绝为日本侵略者及其扶植势力登台，以个人选择维护艺术家的尊严和民族气节。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "A Peking opera master who founded the Mei school, renewed dan performance and became a cultural ambassador known for his wartime integrity.",
+          "achievements": [
+            {
+              "title": "Founded the Mei school of dan performance",
+              "detail": "Renewed singing, movement, dance, costume and staging into a distinctive style. His repertoire, including The Drunken Concubine and Farewell My Concubine, expanded the expressive reach of Peking opera's female roles."
+            },
+            {
+              "title": "Introduced Chinese opera to overseas audiences",
+              "detail": "Performed in Japan, the United States and the Soviet Union. His 1930 American tour was a landmark in explaining Chinese theatrical conventions and sharing their artistry with new audiences."
+            },
+            {
+              "title": "Refused to perform for the occupiers",
+              "detail": "During the War of Resistance against Japanese Aggression, withdrew from the stage and grew a moustache as a declaration of resolve, refusing performances for the invaders and their collaborators."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "梅派を創始した京劇の名優。旦役の革新、海外との文化交流、戦時下の節義で大きな足跡を残しました。",
+          "achievements": [
+            {
+              "title": "梅派を創始し、京劇の旦役を革新",
+              "detail": "歌唱、身振り、舞踊、衣装、舞台表現を磨き、独自の梅派を形成。『貴妃酔酒』『覇王別姫』などの演目を通じ、旦役の表現力と美的な影響を広げました。"
+            },
+            {
+              "title": "海外公演で中国演劇の魅力を伝える",
+              "detail": "日本、米国、ソ連などで公演と交流を実施。1930年の訪米は重要な機会となり、舞台や演劇の型の紹介を通じて中国の表演芸術への理解を深めました。"
+            },
+            {
+              "title": "ひげを蓄えて侵略者への出演を拒む",
+              "detail": "抗日戦争期に舞台を離れ、ひげを蓄えて意志を表明。日本の侵略者とその協力勢力のための出演を拒み、芸術家の尊厳と民族の節義を守りました。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "메이파를 창시한 경극 명인으로, 단역의 혁신과 해외 문화 교류, 전시의 지조로 깊은 영향을 남겼습니다.",
+          "achievements": [
+            {
+              "title": "메이파 창시와 경극 단역의 혁신",
+              "detail": "노래, 몸짓, 무용, 의상과 무대 표현을 발전시켜 독자적인 메이파 양식을 형성했습니다. 《귀비취주》와 《패왕별희》 등은 여성 배역인 단역의 표현력과 미적 영향력을 넓혔습니다."
+            },
+            {
+              "title": "해외 공연으로 중국 희곡을 알림",
+              "detail": "일본·미국·소련 등에서 공연과 교류를 진행했습니다. 1930년 미국 순회공연은 중요한 계기로, 무대와 연기 관습을 소개하며 중국 공연예술에 대한 이해를 높였습니다."
+            },
+            {
+              "title": "수염으로 뜻을 밝히고 침략자 앞 공연 거부",
+              "detail": "항일전쟁 시기 무대를 떠나 수염을 기르며 결의를 드러냈습니다. 일본 침략자와 그 협력 세력을 위한 공연을 거부하며 예술가의 존엄과 민족적 지조를 지켰습니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "向京剧艺术家梅兰芳致敬的民国西装肖像。由用户指定的AI生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。",
+    "file": "sog/portrait-8213.sog",
+    "assetBytes": 3114490,
+    "assetSha256": "5f7f3a4a5c2a2b0d7f73e44b97c3eb29f18b3d4674debffa3a7095fe51ee3289",
+    "poster": "sog/portrait-8213.png",
+    "posterSha256": "ee38d1cca6f095b85003ea93830e9a302ea0923de38bb11a46eb79a2b0ce17fe"
+  },
+  {
+    "id": "zhou-enlai",
+    "title": "Zhou Enlai · A Life of Service",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "back": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "framing": 0.68,
+      "targetHeight": 0.14,
+      "palette": [
+        "#243b51",
+        "#9c765d"
+      ],
+      "edgeFade": true
+    },
+    "i18n": {
+      "zh": {
+        "title": "鞠躬尽瘁 · 周恩来",
+        "description": "用户提供的三维高斯肖像资产，由 canonical (7).ply 转换为 SOG。原始拍摄与建模过程尚未核验，本次仅进行格式编码与交互展示。"
+      },
+      "en": {
+        "title": "Zhou Enlai · A Life of Service",
+        "description": "A user-provided Gaussian portrait converted from canonical (7).ply to SOG. The original capture and modeling process has not been verified; this stage only encodes the format for interactive viewing."
+      },
+      "ja": {
+        "title": "生涯を国に尽くす · 周恩来",
+        "description": "ユーザー提供の3Dガウシアン肖像を canonical (7).ply からSOGへ変換しました。元の撮影・制作過程は未確認で、今回は形式変換と対話表示のみを行っています。"
+      },
+      "ko": {
+        "title": "헌신의 생애 · 저우언라이",
+        "description": "사용자가 제공한 가우시안 초상 자산을 canonical (7).ply에서 SOG로 변환했습니다. 원래 촬영과 제작 과정은 확인되지 않았으며, 이번 단계는 형식 변환과 인터랙티브 전시에 한정됩니다."
+      }
+    },
+    "personId": "zhou-enlai",
+    "birthYear": 1898,
+    "person": {
+      "sources": [
+        {
+          "title": "外交部 · 周恩来生平与新中国外交",
+          "url": "https://www.fmprc.gov.cn/web/ziliao_674904/wjrw_674925/2166_674931/200805/t20080509_9880973.shtml"
+        },
+        {
+          "title": "外交部 · 和平共处与万隆会议",
+          "url": "https://www.fmprc.gov.cn/ziliao_674904/zt_674979/dnzt_674981/qtzt/zggcddwjw100ggs/jszgddzg/202208/t20220824_10750532.shtml"
+        },
+        {
+          "title": "共产党员网 · 周恩来与四个现代化",
+          "url": "https://www.12371.cn/2023/03/05/ARTI1677984038054722.shtml"
+        },
+        {
+          "title": "国家发展改革委 · 1975年政府工作报告原文",
+          "url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202112/P020211214370871779504.pdf"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "新中国首任政府总理、杰出的政治家和外交家。以长期主持国家建设、倡导和平共处和推动重大外交突破，留下深远影响。",
+          "achievements": [
+            {
+              "title": "统筹国家建设，推动四个现代化",
+              "detail": "自1949年起长期主持政府工作，组织经济恢复和工业建设，协调科技、教育与民生事业。1964年提出并于1975年重申农业、工业、国防和科学技术现代化的目标，为国家发展凝聚方向；这些建设与探索是广大建设者和集体领导共同推进的事业。"
+            },
+            {
+              "title": "倡导和平共处，万隆求同存异",
+              "detail": "1953年提出和平共处五项原则，1954年与印度、缅甸领导人共同倡导。1955年率中国代表团出席万隆会议，以求同存异推动各方交流，扩大中国同亚非国家的交往，奠定新中国和平外交的重要基础。"
+            },
+            {
+              "title": "推动中美破冰与中日邦交正常化",
+              "detail": "在毛泽东等领导人作出战略决策后，直接组织和主持中美接触、基辛格访华及1972年尼克松访华等外交行动，推动发表上海公报；同年与田中角荣举行会谈，参与实现中日邦交正常化。相关突破凝聚了中外多方长期的外交努力。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "The first premier of the People's Republic of China, a statesman and diplomat whose work spanned national development, peaceful coexistence and major diplomatic openings.",
+          "achievements": [
+            {
+              "title": "Coordinated national development and modernization",
+              "detail": "Led government work from 1949, organizing economic recovery and industrial construction. In 1964, and again in 1975, he set out modernization goals for agriculture, industry, national defense and science and technology. These were collective projects involving many leaders, institutions and builders."
+            },
+            {
+              "title": "Advanced peaceful coexistence and common ground",
+              "detail": "Proposed the Five Principles of Peaceful Coexistence in 1953 and jointly advocated them with Indian and Burmese leaders in 1954. At Bandung in 1955, he promoted common ground while respecting differences, strengthening engagement with Asian and African countries."
+            },
+            {
+              "title": "Helped open relations with the US and Japan",
+              "detail": "Following strategic decisions by Mao Zedong and other leaders, directly organized US–China contacts, Kissinger's visits and Nixon's 1972 visit, helping produce the Shanghai Communiqué. Talks with Kakuei Tanaka that year contributed to Japan–China normalization. These breakthroughs involved sustained efforts on multiple sides."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "新中国の初代政府総理。国家建設、平和共存の提唱、重要な外交関係の打開に長年取り組んだ政治家・外交家です。",
+          "achievements": [
+            {
+              "title": "国家建設を統括し、四つの近代化を推進",
+              "detail": "1949年から政府を率い、経済復興や工業建設、科学技術・教育・民生の調整に携わりました。1964年、さらに1975年に、農業・工業・国防・科学技術の近代化目標を示しました。国家建設は多くの人々と指導部による共同の事業でした。"
+            },
+            {
+              "title": "平和共存とバンドンでの共通点の追求",
+              "detail": "1953年に平和共存五原則を提示し、1954年にインドとビルマの首脳と共同で提唱。1955年のバンドン会議では、違いを認めつつ共通点を求める姿勢で交流を進め、アジア・アフリカ諸国との関係を広げました。"
+            },
+            {
+              "title": "米中関係の打開と日中国交正常化に尽力",
+              "detail": "毛沢東らの戦略的決定を受け、米中接触、キッシンジャー訪中、1972年のニクソン訪中を直接組織し、上海コミュニケの発表を推進。同年には田中角栄との会談を通じて日中国交正常化にも携わりました。いずれも関係各方面の長年の外交努力による成果です。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "신중국의 초대 정부 총리이자 정치가·외교가입니다. 국가 건설, 평화 공존 원칙과 주요 외교 관계의 돌파구를 마련하는 데 오랫동안 힘썼습니다.",
+          "achievements": [
+            {
+              "title": "국가 건설과 4개 현대화 목표 추진",
+              "detail": "1949년부터 정부를 이끌며 경제 회복, 산업 건설, 과학기술·교육·민생 업무를 조정했습니다. 1964년에 농업·공업·국방·과학기술 현대화 목표를 제시하고 1975년에 재확인했습니다. 국가 건설은 여러 지도자와 기관, 수많은 구성원이 함께 추진한 사업입니다."
+            },
+            {
+              "title": "평화 공존과 반둥회의의 구동존이",
+              "detail": "1953년 평화 공존 5원칙을 제시하고 1954년 인도·버마 지도자들과 공동 제창했습니다. 1955년 반둥회의에서는 차이를 인정하면서 공통점을 찾는 태도로 아시아·아프리카 국가들과의 교류를 넓혔습니다."
+            },
+            {
+              "title": "미중 관계의 돌파구와 중일 국교 정상화",
+              "detail": "마오쩌둥 등 지도부의 전략적 결정에 따라 미중 접촉, 키신저의 방중, 1972년 닉슨 방중을 직접 조직하고 상하이 공동성명 발표를 추진했습니다. 같은 해 다나카 가쿠에이와의 회담으로 중일 국교 정상화에도 참여했습니다. 이는 여러 당사자의 오랜 외교 노력이 함께 만든 성과입니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "用户提供的三维高斯肖像资产，由 canonical (7).ply 转换为 SOG。原始拍摄与建模过程尚未核验，本次仅进行格式编码与交互展示。",
+    "file": "sog/zhou-enlai.sog",
+    "assetBytes": 3024438,
+    "assetSha256": "1dc3a601266e2d276ad41cf083450dc2ff5fdc03db2c1838c878ae11418917bd",
+    "poster": "sog/zhou-enlai.png",
+    "posterSha256": "4879511972a037d60e8c094878c9348e866b6be91bfd18bd4ebec219763de1e8"
+  },
+  {
+    "id": "portrait-5494",
+    "title": "Lin Huiyin · Architecture & Poetry",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        -0.36279963133851273,
+        0.7660612209984619,
+        0.5305908340548163
+      ],
+      "back": [
+        -0.2710514334741365,
+        -0.6315169436219303,
+        0.7264416496388623
+      ],
+      "fov": 14.453936246770914,
+      "distance": 6.9079435601678405,
+      "target": [
+        -0.015513531105314282,
+        -0.07358336176141922,
+        -0.06975660686654273
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "palette": [
+        "#263f45",
+        "#987956"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0
+    },
+    "i18n": {
+      "zh": {
+        "title": "诗意匠心 · 林徽因",
+        "description": "向建筑学家、作家林徽因致敬的毕业肖像。由用户指定的 AI 生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。"
+      },
+      "en": {
+        "title": "Lin Huiyin · Architecture & Poetry",
+        "description": "A graduation portrait honoring architect and writer Lin Huiyin. Reconstructed from the supplied AI-generated multiview video, this is an artistic interpretation, not a scan of Lin or historical footage."
+      },
+      "ja": {
+        "title": "詩と建築をつなぐ · 林徽因",
+        "description": "建築家・作家の林徽因に捧げる卒業肖像です。指定のAI生成多視点映像から再構成した芸術的な解釈であり、本人のスキャンや歴史映像ではありません。"
+      },
+      "ko": {
+        "title": "시와 건축을 잇다 · 린후이인",
+        "description": "건축가이자 작가인 린후이인에게 바치는 졸업 초상입니다. 지정된 AI 생성 다중 시점 영상으로 재구성한 예술적 해석으로, 본인 스캔이나 역사 영상이 아닙니다."
+      }
+    },
+    "personId": "lin-huiyin",
+    "birthYear": 1904,
+    "person": {
+      "sources": [
+        {
+          "title": "杭州市档案馆 · 林徽因",
+          "url": "https://www.hzarchives.org.cn/info/4726"
+        },
+        {
+          "title": "清华大学 · 梁思成林徽因故居",
+          "url": "https://www.tsinghua.edu.cn/info/1366/81499.htm"
+        },
+        {
+          "title": "清华大学 · 林徽因生平",
+          "url": "https://www.redweb.tsinghua.edu.cn/info/1005/1558.htm"
+        },
+        {
+          "title": "清华大学 · 佛光寺与古建筑调查",
+          "url": "https://www.tsinghua.edu.cn/info/1177/25750.htm"
+        },
+        {
+          "title": "清华大学校史馆 · 国徽的诞生",
+          "url": "https://xsg.tsinghua.edu.cn/info/1003/3051.htm"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "中国建筑学家、作家，以科学调查守护古建筑，也以诗意与设计延续民族文化。",
+          "achievements": [
+            {
+              "title": "考察佛光寺，留下古建测绘资料",
+              "detail": "与梁思成、莫宗江、纪玉堂等同仁开展古建筑考察。1937年参与佛光寺东大殿的调查与唐代断代研究，并通过长期测绘、记录和文献研究，为中国建筑史与遗产保护留下基础资料。"
+            },
+            {
+              "title": "参与国徽与人民英雄纪念碑设计",
+              "detail": "作为清华大学设计团队成员参与中华人民共和国国徽图案设计，并承担人民英雄纪念碑碑座装饰纹样等设计工作，将传统艺术语言融入国家纪念性公共设计。"
+            },
+            {
+              "title": "改进景泰蓝设计，延续传统工艺",
+              "detail": "参与景泰蓝工艺的整理与设计改进，关注传统纹样和工艺在现代生活中的延续；她的建筑研究、设计与文学创作共同构成了丰富的文化贡献。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "A Chinese architect and writer who brought scholarly rigor, design and poetry to the preservation of cultural heritage.",
+          "achievements": [
+            {
+              "title": "Documented Foguang Temple and historic buildings",
+              "detail": "Worked with Liang Sicheng, Mo Zongjiang, Ji Yutang and colleagues on architectural surveys. Took part in the 1937 investigation identifying Foguang Temple’s East Hall as Tang architecture, contributing measured records and research to architectural history and conservation."
+            },
+            {
+              "title": "Contributed to the emblem and national monument",
+              "detail": "Participated in the Tsinghua team's design of China's national emblem and designed decorative elements for the base of the Monument to the People's Heroes, bringing traditional artistic forms into civic commemoration."
+            },
+            {
+              "title": "Renewed cloisonné design and craftsmanship",
+              "detail": "Contributed to the study and design renewal of cloisonne enamel, helping carry traditional patterns and craftsmanship into modern life. Her architectural scholarship, design and writing form a broad cultural legacy."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "古建築の調査と保護に取り組み、設計と文学を通して文化をつないだ中国の建築家・作家です。",
+          "achievements": [
+            {
+              "title": "仏光寺と古建築の調査・測量に貢献",
+              "detail": "梁思成、莫宗江、紀玉堂らと古建築を調査。1937年の仏光寺東大殿の調査と唐代建築としての年代研究に参加し、測量・記録・文献研究を通じて建築史と文化遺産保護の基礎資料を残しました。"
+            },
+            {
+              "title": "国章と人民英雄紀念碑の設計に参加",
+              "detail": "清華大学の設計チームの一員として中国の国章図案に参加し、人民英雄紀念碑の台座装飾などを担当しました。伝統的な造形を公共の記念空間へと生かしました。"
+            },
+            {
+              "title": "景泰藍のデザインと伝統工芸を継承",
+              "detail": "景泰藍の工芸研究やデザイン改良にも関わり、伝統文様と技術の現代への継承を支えました。建築研究、設計、文学にわたる活動は、幅広い文化的遺産となっています。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "고건축 조사와 보존에 힘쓰고, 설계와 문학으로 문화유산을 이어 간 중국의 건축가이자 작가입니다.",
+          "achievements": [
+            {
+              "title": "포광사와 고건축 조사·실측에 기여",
+              "detail": "량쓰청·모쭝장·지위탕 등과 고건축을 조사했습니다. 1937년 포광사 동대전 조사와 당대 건축 연대 연구에 참여했으며, 실측·기록·문헌 연구로 건축사와 유산 보존의 기초 자료를 남겼습니다."
+            },
+            {
+              "title": "국장과 인민영웅기념비 설계 참여",
+              "detail": "칭화대학교 설계팀의 일원으로 중국 국장 도안에 참여했으며, 인민영웅기념비 기단의 장식 문양 등을 설계했습니다. 전통 조형을 국가의 공공 기념 공간에 접목했습니다."
+            },
+            {
+              "title": "경태람 디자인과 전통 공예의 계승",
+              "detail": "경태람 공예 연구와 디자인 개선에 참여하며 전통 문양과 기술이 현대 생활로 이어지도록 힘썼습니다. 건축 연구와 설계, 문학 활동은 폭넓은 문화적 유산을 남겼습니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "向建筑学家、作家林徽因致敬的毕业肖像。由用户指定的 AI 生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。",
+    "file": "sog/portrait-5494.sog",
+    "assetBytes": 3059097,
+    "assetSha256": "9a2cc9ba356ba9b7137986b04b52617c0e98243278e7d1c2ffbf39553953157e",
+    "poster": "sog/portrait-5494.png",
+    "posterSha256": "bfe08ec9ff0159a9a9a057338e70d0491798db42263d7002eb1b5ff56eff032c"
+  },
+  {
+    "id": "portrait-7041",
+    "title": "Wang Daheng · A Life in Optics",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        -0.08021792185977494,
+        -0.03648634657140204,
+        0.9961093471734772
+      ],
+      "back": [
+        0.8418922184354984,
+        0.5325367199467738,
+        0.08730483632701212
+      ],
+      "fov": 13.965144712209963,
+      "distance": 10.967083000628133,
+      "target": [
+        0.10023951185528723,
+        -0.04602714824365073,
+        -0.6858694314742743
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "palette": [
+        "#28334c",
+        "#b4a078"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0
+    },
+    "i18n": {
+      "zh": {
+        "title": "追光报国 · 王大珩",
+        "description": "向光学家王大珩致敬的人物肖像。由用户指定的 AI 生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。"
+      },
+      "en": {
+        "title": "Wang Daheng · A Life in Optics",
+        "description": "A portrait honoring optical scientist Wang Daheng. Reconstructed from the supplied AI-generated multiview video, this is an artistic interpretation, not a scan of Wang or historical footage."
+      },
+      "ja": {
+        "title": "光に捧げた生涯 · 王大珩",
+        "description": "光学者の王大珩に捧げる肖像です。指定のAI生成多視点映像から再構成した芸術的な解釈であり、本人のスキャンや歴史映像ではありません。"
+      },
+      "ko": {
+        "title": "빛에 바친 생애 · 왕다헝",
+        "description": "광학자 왕다헝에게 바치는 초상입니다. 지정된 AI 생성 다중 시점 영상으로 재구성한 예술적 해석으로, 본인 스캔이나 역사 영상이 아닙니다."
+      }
+    },
+    "personId": "wang-daheng",
+    "birthYear": 1915,
+    "person": {
+      "sources": [
+        {
+          "title": "中国科学院长春光机所 · 王大珩生平介绍",
+          "url": "https://www.ciomp.cas.cn/zt/mhwdh_181722/spjs/"
+        },
+        {
+          "title": "中国科学院学部 · 王大珩院士",
+          "url": "https://www.casad.cas.cn/zt2022/mhys/2011/201505/t20150512_4683200.html"
+        },
+        {
+          "title": "中国科学院长春光机所 · 光学事业与教育",
+          "url": "https://www.ciomp.cas.cn/kxcb/kpwz/201810/t20181025_5150052.html"
+        },
+        {
+          "title": "中国科学院 · 光学与863计划",
+          "url": "https://www.cas.cn/xzfc/202104/t20210426_4785840.shtml"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "中国应用光学家、战略科学家，长期致力于光学研究、精密仪器、人才培养与国家高技术发展。",
+          "achievements": [
+            {
+              "title": "建设长春光学基地，研制国产光学仪器",
+              "detail": "组织建设中国科学院仪器馆及长春光机所，带领团队推进光学玻璃、精密仪器和激光等研究；倡导和推动光学高等教育，为中国光学事业培养人才、建设科研基础。"
+            },
+            {
+              "title": "发展靶场光测，支撑“两弹一星”",
+              "detail": "主持和组织动态光学观测、跟踪测量等技术与设备研制，为重大国防和航天工程提供光学测量支持。1999年获‘两弹一星功勋奖章’，相关成果凝聚了众多科研人员的共同努力。"
+            },
+            {
+              "title": "四位科学家共同倡议863计划",
+              "detail": "1986年与王淦昌、陈芳允、杨嘉墀联名提出发展战略性高技术的建议，推动‘863’计划形成，以科学家的集体建言服务国家科技发展战略。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "A Chinese optical scientist and strategic science leader devoted to precision instruments, education and national high-tech research.",
+          "achievements": [
+            {
+              "title": "Built Changchun optics and domestic instruments",
+              "detail": "Helped establish the Chinese Academy of Sciences' instrument and optics institutions in Changchun. Led teams developing optical glass, precision instruments and laser research, while promoting higher education and training in optics."
+            },
+            {
+              "title": "Developed optical tracking for strategic programs",
+              "detail": "Organized dynamic optical observation and tracking systems that supported major defense and space projects. Received the Two Bombs, One Satellite Merit Medal in 1999; these achievements were the work of many researchers."
+            },
+            {
+              "title": "Co-proposed the national 863 Program",
+              "detail": "In 1986, joined Wang Ganchang, Chen Fangyun and Yang Jiachi in proposing strategic high-technology research, helping initiate the national 863 Program through collective scientific advice."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "精密機器、光学教育、国家の先端技術開発に尽力した中国の応用光学者・科学戦略の指導者です。",
+          "achievements": [
+            {
+              "title": "長春の光学拠点と国産光学機器を育成",
+              "detail": "中国科学院の儀器館や長春の光学研究機関の整備を進め、研究チームと光学ガラス、精密機器、レーザーなどの研究を推進しました。光学の高等教育と人材育成にも力を注ぎました。"
+            },
+            {
+              "title": "試験場の光学計測で「両弾一星」を支援",
+              "detail": "動的な光学観測や追跡計測の技術・装置開発を組織し、国防や宇宙分野の主要事業を支えました。1999年に両弾一星功勲勲章を受章。成果には多くの研究者の協力がありました。"
+            },
+            {
+              "title": "四人の科学者として863計画を共同提言",
+              "detail": "1986年、王淦昌、陳芳允、楊嘉墀とともに戦略的な先端技術の発展を提言し、国家の863計画の成立を後押ししました。科学者の共同提言を政策に結びつけた貢献です。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "정밀 기기와 광학 교육, 국가 첨단기술 발전에 힘쓴 중국의 응용광학자이자 과학 전략 지도자입니다.",
+          "achievements": [
+            {
+              "title": "창춘 광학 기반과 국산 광학 기기 발전",
+              "detail": "중국과학원 의기관과 창춘 광학 연구기관의 설립과 발전을 이끌었습니다. 연구진과 함께 광학 유리, 정밀 기기, 레이저 연구를 추진하고 광학 고등교육과 인재 양성에 힘썼습니다."
+            },
+            {
+              "title": "시험장 광학 측정으로 양탄일성 지원",
+              "detail": "동적 광학 관측과 추적 측정 기술 및 장비 개발을 조직해 주요 국방·우주 사업을 지원했습니다. 1999년 양탄일성 공훈장을 받았으며, 성과에는 많은 연구자의 공동 노력이 담겨 있습니다."
+            },
+            {
+              "title": "네 과학자의 863계획 공동 제안",
+              "detail": "1986년 왕간창, 천팡윈, 양자치와 함께 전략적 첨단기술 발전을 제안하여 국가 863계획 수립에 기여했습니다. 과학자들의 공동 건의를 국가 과학기술 전략으로 연결했습니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "向光学家王大珩致敬的人物肖像。由用户指定的 AI 生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。",
+    "file": "sog/portrait-7041.sog",
+    "assetBytes": 3107055,
+    "assetSha256": "0e2170901bffe0c8fc28b04847b845bf75fd5f184f73350e871a010fad8a0bac",
+    "poster": "sog/portrait-7041.png",
+    "posterSha256": "00d70e694657fdb385d5e2911943d80504b933726078f00f1348201d0081fc5e"
+  },
+  {
+    "id": "portrait-3208",
+    "title": "Jiao Yulu · Devoted to the People",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        0.00993298165634049,
+        0.029041188066733614,
+        0.9995288616498713
+      ],
+      "back": [
+        -0.4942277273197263,
+        -0.8688093304147017,
+        0.030154617104779506
+      ],
+      "fov": 11.70235039922485,
+      "distance": 11.269417305360891,
+      "target": [
+        0.0025841939535364844,
+        0.007150319500892621,
+        0.24836808825697498
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "palette": [
+        "#3b4030",
+        "#9a7450"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0
+    },
+    "i18n": {
+      "zh": {
+        "title": "人民公仆 · 焦裕禄",
+        "description": "向焦裕禄致敬的人物肖像。由用户指定的 AI 生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。"
+      },
+      "en": {
+        "title": "Jiao Yulu · Devoted to the People",
+        "description": "A portrait honoring Jiao Yulu. Reconstructed from the supplied AI-generated multiview video, this is an artistic interpretation, not a scan of Jiao or historical footage."
+      },
+      "ja": {
+        "title": "人民に尽くす · 焦裕禄",
+        "description": "焦裕禄に捧げる肖像です。指定のAI生成多視点映像から再構成した芸術的な解釈であり、本人のスキャンや歴史映像ではありません。"
+      },
+      "ko": {
+        "title": "인민을 위한 헌신 · 자오위루",
+        "description": "자오위루에게 바치는 초상입니다. 지정된 AI 생성 다중 시점 영상으로 재구성한 예술적 해석으로, 본인 스캔이나 역사 영상이 아닙니다."
+      }
+    },
+    "personId": "jiao-yulu",
+    "birthYear": 1922,
+    "person": {
+      "sources": [
+        {
+          "title": "地图线稿 · © OpenStreetMap contributors（ODbL）",
+          "url": "https://www.openstreetmap.org/relation/3283912"
+        },
+        {
+          "title": "共产党员网 · 县委书记焦裕禄如何调查研究",
+          "url": "https://www.12371.cn/2023/04/14/ARTI1681429617858178.shtml"
+        },
+        {
+          "title": "共产党员网 · 焦裕禄精神述评",
+          "url": "https://www.12371.cn/2021/08/18/ARTI1629283949200739.shtml"
+        },
+        {
+          "title": "兰考县人民政府 · 焦裕禄传",
+          "url": "https://www.lankao.gov.cn/kfslkxwz/c00360/pc/content/content_1976560526651985920.html"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "曾任河南兰考县委书记，带领干部群众抗灾治害、改善生产生活条件，留下亲民爱民、科学求实与无私奉献的精神榜样。",
+          "achievements": [
+            {
+              "title": "带领兰考干部群众治理“三害”",
+              "detail": "推动排涝治沙、改良盐碱地和栽种泡桐等措施，带领当地干部群众探索改善农业生产条件的办法。治理成果来自集体实践和此后长期接续奋斗，并非由他一人在短期内完成。"
+            },
+            {
+              "title": "实地调查风沙、内涝与盐碱",
+              "detail": "组织干部、农民和技术人员深入实地，调查风沙、内涝、盐碱的分布与规律，尊重群众经验，为因地制宜治理兰考‘三害’积累第一手资料。"
+            },
+            {
+              "title": "救灾为民，树立县委书记榜样",
+              "detail": "深入灾区了解群众困难，重视救灾与生产自救，带病坚持工作，严于律己。他所体现的为民服务、务实担当和廉洁奉献，持续成为公共服务与干部教育的重要精神资源。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "As Lankao's county Party secretary in Henan, he worked with local people to confront environmental hardship and improve rural livelihoods.",
+          "achievements": [
+            {
+              "title": "Mobilized Lankao against three environmental hazards",
+              "detail": "Promoted drainage, sand control, saline-soil improvement and paulownia planting to support agriculture. These efforts depended on local communities and continued over generations; they were not completed by one person in a brief tenure."
+            },
+            {
+              "title": "Investigated sand, waterlogging and saline soil",
+              "detail": "Organized officials, farmers and technicians to study windblown sand, waterlogging and saline soils. Field evidence and local knowledge informed responses suited to Lankao's conditions."
+            },
+            {
+              "title": "Put disaster relief and public service first",
+              "detail": "Visited affected communities, attended to relief and agricultural recovery, worked through illness and upheld personal discipline. His practical concern for people's needs became an enduring example in public-service education."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "河南省蘭考県の党委員会書記として、住民や幹部と災害対策と農村生活の改善に取り組みました。",
+          "achievements": [
+            {
+              "title": "蘭考の幹部・住民と「三害」の対策を推進",
+              "detail": "排水、防砂、塩害土壌の改良、キリの植栽などを進め、農業生産条件の改善を目指しました。成果は住民との共同実践と後世の継続的な努力によるもので、短期間の個人の業績ではありません。"
+            },
+            {
+              "title": "砂害・冠水・塩害を現地で調査",
+              "detail": "幹部、農民、技術者と風砂、冠水、塩類集積の分布や性質を調査しました。住民の経験を尊重し、地域の実情に合う対策のために一次資料を集めました。"
+            },
+            {
+              "title": "被災者に寄り添う公共奉仕の模範",
+              "detail": "被災地で生活の困難を把握し、救済と生産の回復を重視しました。病を抱えながら働き、自らを律した姿勢は、実務と住民本位の公共奉仕を学ぶ模範となっています。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "허난성 란카오현 당위원회 서기로서 주민과 간부들과 함께 재해에 대응하고 농촌의 생산과 생활 여건을 개선하고자 힘썼습니다.",
+          "achievements": [
+            {
+              "title": "란카오 간부·주민과 삼해 대책 추진",
+              "detail": "배수, 모래 피해 방지, 염류 토양 개량과 오동나무 식재 등을 추진하며 농업 생산 여건을 개선하고자 했습니다. 성과는 주민들의 공동 실천과 이후 세대의 지속적인 노력에 따른 것으로, 한 사람이 짧은 기간에 완성한 일이 아닙니다."
+            },
+            {
+              "title": "풍사·침수·염해의 현장 조사",
+              "detail": "간부와 농민, 기술자들을 조직해 모래바람과 침수, 염류 토양의 분포와 특성을 조사했습니다. 주민의 경험을 존중하며 지역 실정에 맞는 대책의 기초 자료를 모았습니다."
+            },
+            {
+              "title": "이재민 구호와 공공 봉사의 모범",
+              "detail": "피해 지역을 찾아 주민의 어려움을 살피고 구호와 생산 회복에 힘썼습니다. 질병 속에서도 일하고 스스로를 엄격히 다스린 태도는 실무와 주민 중심의 공공 봉사를 배우는 모범으로 이어지고 있습니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "向焦裕禄致敬的人物肖像。由用户指定的 AI 生成多视角视频重建，是艺术化演绎，并非本人扫描或历史影像。",
+    "file": "sog/portrait-3208.sog",
+    "assetBytes": 3055840,
+    "assetSha256": "6cb71c9ddc475a1700864f9d80ecb5d9ec8229602d1f705564c2f415a308ae91",
+    "poster": "sog/portrait-3208.png",
+    "posterSha256": "5fb19d98db4ddacc0f14e2294e90b18f40386a42d2e95fa9045c3ae8f18cc9ff"
+  },
+  {
+    "id": "portrait-4325",
+    "title": "Yuan Longping · Pioneer of Hybrid Rice",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        0.0017028927274896424,
+        0.027422391053618878,
+        0.9996224850538634
+      ],
+      "back": [
+        -0.08460141134566462,
+        -0.996036195621269,
+        0.02746813081792742
+      ],
+      "fov": 8.675154990423865,
+      "distance": 11.223823846491964,
+      "target": [
+        0.04187343195223736,
+        -0.009630004471187448,
+        -0.22022909444944194
+      ]
+    },
+    "display": {
+      "mode": "bust",
+      "palette": [
+        "#263e35",
+        "#a8844f"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0.04
+    },
+    "i18n": {
+      "zh": {
+        "title": "国士无双 · 袁隆平",
+        "description": "袁隆平是中国杂交水稻研究的先驱。本作以 AI 生成的多视角影像为基础，通过三维高斯重建向这位农业科学家致敬。作品为艺术化演绎，并非本人扫描或历史影像。"
+      },
+      "en": {
+        "title": "Yuan Longping · Pioneer of Hybrid Rice",
+        "description": "A tribute to Yuan Longping, a pioneer of hybrid rice research in China. Reconstructed from AI-generated multiview imagery, this artistic interpretation honors his contribution to agriculture. It is not a scan of Yuan or historical footage."
+      },
+      "ja": {
+        "title": "食を支えた科学者 · 袁隆平",
+        "description": "中国のハイブリッド米研究を切り拓いた袁隆平に捧げる作品です。AI生成の多視点映像を3Dガウシアンで再構成しました。本人のスキャンや歴史映像ではなく、芸術的な解釈です。"
+      },
+      "ko": {
+        "title": "식량을 위한 연구 · 위안룽핑",
+        "description": "중국 하이브리드 벼 연구의 선구자 위안룽핑에게 바치는 작품입니다. AI가 생성한 다중 시점 영상을 3D 가우시안으로 재구성했습니다. 본인 스캔이나 역사 영상이 아닌 예술적 해석입니다."
+      }
+    },
+    "personId": "yuan-longping",
+    "birthYear": 1930,
+    "person": {
+      "sources": [
+        {
+          "title": "中华人民共和国科学技术部 · 袁隆平",
+          "url": "https://www.most.gov.cn/ztzl/kjrw/200709/t20070904_54260.html"
+        },
+        {
+          "title": "国家发展和改革委员会 · 袁隆平的贡献",
+          "url": "https://www.ndrc.gov.cn/wsdwhfz/202112/t20211231_1311192.html"
+        },
+        {
+          "title": "农业农村部 · 水稻种业研究与协作",
+          "url": "https://zys.moa.gov.cn/mhsh/202104/t20210422_6366373.htm"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "中国杂交水稻研究的开创者和带头人，以科研与推广工作为国家粮食安全作出重要贡献。",
+          "achievements": [
+            {
+              "title": "推动三系配套，杂交稻走向生产",
+              "detail": "围绕水稻雄性不育与杂种优势利用开展研究，与全国科研协作团队共同推进三系配套，推动杂交水稻由试验走向大面积生产应用，为提高水稻产量提供重要技术路径。"
+            },
+            {
+              "title": "推进两系与超级杂交稻研究",
+              "detail": "带领团队推进两系法杂交水稻和超级杂交稻研究，持续探索提高水稻产量的技术路径。"
+            },
+            {
+              "title": "推广育种技术，服务粮食安全",
+              "detail": "长期致力于杂交水稻技术的应用、推广和人才培养，为中国粮食生产与农业科技发展作出重要贡献。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "A pioneer and leader of hybrid rice research in China whose research and outreach made major contributions to food security.",
+          "achievements": [
+            {
+              "title": "Advanced three-line hybrid rice into production",
+              "detail": "Studied male sterility and hybrid vigor in rice. Working within nationwide research collaboration, advanced the three-line system and helped bring hybrid rice from experiments into large-scale farming as a route to higher yields."
+            },
+            {
+              "title": "Led two-line and super hybrid rice research",
+              "detail": "Led research on two-line hybrid rice and super hybrid rice, pursuing new technical approaches to higher yields."
+            },
+            {
+              "title": "Shared breeding expertise for food security",
+              "detail": "Dedicated his career to applying and promoting hybrid rice technology and developing research talent for Chinese agriculture."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "中国のハイブリッド米研究の開拓者・指導者。研究と技術普及を通じ、中国の食料安全保障に貢献しました。",
+          "achievements": [
+            {
+              "title": "三系法を進め、ハイブリッド米を実用化",
+              "detail": "イネの雄性不稔と雑種強勢を研究。全国の研究協力の中で三系法を進め、実験から大規模な農業利用へとつなぎ、収量向上の重要な技術的道筋を開きました。"
+            },
+            {
+              "title": "二系法とスーパー・ハイブリッド米を推進",
+              "detail": "チームを率いて二系法ハイブリッド米やスーパー稲の研究を推進し、収量向上の技術を追求しました。"
+            },
+            {
+              "title": "育種技術の普及で食料安全保障に貢献",
+              "detail": "研究成果の応用・普及と人材育成に長年取り組み、中国の食料生産と農業科学の発展を支えました。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "중국 하이브리드 벼 연구의 개척자이자 지도자로, 연구와 기술 보급을 통해 식량 안보에 기여했습니다.",
+          "achievements": [
+            {
+              "title": "삼계법 발전과 하이브리드 벼 실용화",
+              "detail": "벼의 웅성불임과 잡종강세를 연구했습니다. 전국 연구 협력 속에서 삼계법을 발전시키고 실험에서 대규모 농업 활용으로 이어지도록 기여해 수량 향상의 중요한 기술 경로를 열었습니다."
+            },
+            {
+              "title": "이계법과 슈퍼 하이브리드 벼 연구",
+              "detail": "연구팀을 이끌어 이계법 하이브리드 벼와 슈퍼 벼 연구를 추진하며 수확량을 높이는 기술을 탐구했습니다."
+            },
+            {
+              "title": "육종 기술 보급으로 식량 안보에 기여",
+              "detail": "연구 성과의 활용과 보급, 인재 양성에 평생 힘써 중국 식량 생산과 농업 과학의 발전을 뒷받침했습니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "袁隆平是中国杂交水稻研究的先驱。本作以 AI 生成的多视角影像为基础，通过三维高斯重建向这位农业科学家致敬。作品为艺术化演绎，并非本人扫描或历史影像。",
+    "file": "sog/portrait-4325.sog",
+    "assetBytes": 3025097,
+    "assetSha256": "f76b90dd96fadb8b50419cfe6c323d5a90feb2887a8bf1cb605dab7317e3652d",
+    "poster": "sog/portrait-4325.png",
+    "posterSha256": "321d5b9bc4fbf20d8d582792318a761e4cf61679e48852de06cab1761220b725"
+  },
+  {
+    "id": "portrait-2861",
+    "title": "Liang Wenfeng · Open Models, New Frontiers",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        0.020587313799924956,
+        -0.000547046443973298,
+        0.9997879091340782
+      ],
+      "back": [
+        -0.9757609995259946,
+        -0.21792553394611064,
+        0.01997331866102403
+      ],
+      "fov": 10.111349620004171,
+      "distance": 9.914482441173737,
+      "target": [
+        -0.01197730191992541,
+        0.023496522584587343,
+        -0.3287631852440137
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "palette": [
+        "#182e4c",
+        "#71aab4"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0
+    },
+    "i18n": {
+      "zh": {
+        "title": "开源求索 · 梁文锋",
+        "description": "向深度求索创始人梁文锋致敬的肖像，由用户指定的AI生成多视角视频重建。作品是艺术化演绎，并非本人扫描或纪实影像。"
+      },
+      "en": {
+        "title": "Liang Wenfeng · Open Models, New Frontiers",
+        "description": "A portrait honoring DeepSeek founder Liang Wenfeng, reconstructed from the supplied AI-generated multiview video. An artistic interpretation, not a scan or documentary footage."
+      },
+      "ja": {
+        "title": "オープンなAIを探究 · 梁文鋒",
+        "description": "深度求索創業者・梁文鋒に捧げる肖像。指定のAI生成多視点映像から再構成した芸術的解釈で、本人のスキャンや記録映像ではありません。"
+      },
+      "ko": {
+        "title": "열린 AI를 탐구하다 · 량원펑",
+        "description": "딥시크 창업자 량원펑에게 바치는 초상입니다. 지정된 AI 생성 다중 시점 영상의 예술적 재구성이며 본인 스캔이나 기록 영상이 아닙니다。"
+      }
+    },
+    "personId": "liang-wenfeng",
+    "birthYear": 1985,
+    "person": {
+      "sources": [
+        {
+          "title": "杭州政协网 · 深度求索的创立",
+          "url": "https://www.hzzx.gov.cn/cshz/content/2025-01/07/content_8837653.htm"
+        },
+        {
+          "title": "DeepSeek 官方 · DeepSeek-V3 技术报告与仓库",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3"
+        },
+        {
+          "title": "DeepSeek 官方 · DeepSeek-R1 模型、文档与许可证",
+          "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "深度求索创始人，关注基础模型研究与开放技术生态。其组织推动的研究成果来自科研团队共同努力。",
+          "achievements": [
+            {
+              "title": "创办深度求索，投入基础模型研究",
+              "detail": "2023年创立深度求索，为人工智能基础模型研究组建团队并投入研发资源，推动中国本土模型研发与技术探索。创办和组织研发是其个人角色，具体技术成果由团队完成。"
+            },
+            {
+              "title": "支持团队探索高效模型架构",
+              "detail": "深度求索团队在DeepSeek-V3等模型中研究混合专家、多头潜在注意力及训练工程方法，探索模型能力与计算效率的平衡，不将团队技术归为创始人个人独立发明。"
+            },
+            {
+              "title": "公开模型与报告，扩大技术交流",
+              "detail": "通过公开模型权重、推理示例和技术报告，方便研究者与开发者开展研究和应用。DeepSeek-R1仓库与模型采用MIT许可；不同模型的具体使用范围仍须依各自许可证判断。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "Founder of DeepSeek, supporting foundational model research and an open technical ecosystem. Research achievements belong to the teams that develop them.",
+          "achievements": [
+            {
+              "title": "Founded DeepSeek to pursue foundational models",
+              "detail": "Established DeepSeek in 2023, organizing a research team and investing in model development. His role as founder and organizer is distinct from the technical work carried out collectively by researchers and engineers."
+            },
+            {
+              "title": "Supported research into efficient model architectures",
+              "detail": "The DeepSeek team explored mixture-of-experts, multi-head latent attention and training engineering in models such as DeepSeek-V3, seeking stronger capabilities with efficient computation. These are team achievements, not inventions attributed solely to the founder."
+            },
+            {
+              "title": "Shared models and technical research",
+              "detail": "Public weights, inference examples and reports support research and development. The DeepSeek-R1 repository and model use the MIT License; other model releases retain their respective licensing terms."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "深度求索の創業者。基盤モデル研究と開かれた技術交流を支えています。研究成果は開発チームの共同の仕事です。",
+          "achievements": [
+            {
+              "title": "深度求索を創業し基盤モデル研究に投資",
+              "detail": "2023年に深度求索を設立し、研究チームの組織と開発資源の投入を進めました。創業者としての役割と、研究者・技術者による具体的な技術開発を区別して紹介します。"
+            },
+            {
+              "title": "効率的なモデル構造の研究を支援",
+              "detail": "チームはDeepSeek-V3などで混合エキスパート、多頭潜在注意力、学習工程を研究し、能力と計算効率の両立を探っています。創業者一人の発明として扱うものではありません。"
+            },
+            {
+              "title": "モデルと技術報告を公開し交流を促進",
+              "detail": "重み、推論例、技術報告の公開で研究・開発を支えています。DeepSeek-R1のリポジトリとモデルはMITライセンスを採用。他のモデルの利用条件は各ライセンスに従います。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "딥시크 창업자로서 기반 모델 연구와 열린 기술 생태계를 지원합니다. 연구 성과는 개발팀의 공동 작업으로 소개합니다.",
+          "achievements": [
+            {
+              "title": "딥시크 창업과 기반 모델 연구 투자",
+              "detail": "2023년 딥시크를 설립해 연구팀을 조직하고 모델 개발에 자원을 투입했습니다. 창업자·조직자로서의 역할과 연구자·엔지니어가 공동 수행한 기술 개발을 구분합니다."
+            },
+            {
+              "title": "효율적인 모델 구조 연구 지원",
+              "detail": "딥시크 연구진은 DeepSeek-V3 등에서 전문가 혼합, 다중 헤드 잠재 주의와 학습 엔지니어링을 연구하며 성능과 계산 효율의 균형을 탐구했습니다. 이를 창업자 개인의 독자 발명으로 돌리지 않습니다."
+            },
+            {
+              "title": "모델과 기술 보고서 공개로 교류 확대",
+              "detail": "모델 가중치, 추론 예제, 기술 보고서를 공개해 연구와 개발을 지원합니다. DeepSeek-R1 저장소와 모델은 MIT 라이선스를 적용하며, 다른 모델의 사용 범위는 각각의 라이선스에 따릅니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "向深度求索创始人梁文锋致敬的肖像，由用户指定的AI生成多视角视频重建。作品是艺术化演绎，并非本人扫描或纪实影像。",
+    "file": "sog/portrait-2861.sog",
+    "assetBytes": 3060366,
+    "assetSha256": "ea26dc6b943633df4916661bac3fd0e53ce95318bb5897f1419a3d07a996d700",
+    "poster": "sog/portrait-2861.png",
+    "posterSha256": "45740e5b448efbb1755ca34c455555e01db4ed956ac8648ab62422b0b7901a4e"
+  },
+  {
+    "id": "portrait-liu-yifei",
+    "title": "Liu Yifei · A Life on Screen",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        0.06514208977816172,
+        0.8446096534973584,
+        0.531404781083504
+      ],
+      "back": [
+        -0.5754510641553929,
+        -0.40327140518276894,
+        0.7114971865891958
+      ],
+      "fov": 11.768965506181463,
+      "distance": 10.318409711936242,
+      "target": [
+        0.1441234091504624,
+        0.0516962403448904,
+        0.14586647228980265
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "palette": [
+        "#343242",
+        "#b88b7c"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0
+    },
+    "i18n": {
+      "zh": {
+        "title": "光影芳华 · 刘亦菲",
+        "description": "以用户提供的围巾肖像环绕视频重建，向演员刘亦菲致意。这是三维艺术展示，不是本人扫描或纪实影像；视频的生成来源未经独立核验。"
+      },
+      "en": {
+        "title": "Liu Yifei · A Life on Screen",
+        "description": "Reconstructed from the supplied scarf-portrait orbit video, honoring actor Liu Yifei. An artistic 3D presentation, not a scan or documentary record; the video's generation provenance has not been independently verified."
+      },
+      "ja": {
+        "title": "映像に咲く表現 · 劉亦菲",
+        "description": "提供されたスカーフ姿の周回映像から再構成した、俳優・劉亦菲に捧げる3D表現です。本人のスキャンや記録映像ではなく、映像の生成経緯は独立に検証していません。"
+      },
+      "ko": {
+        "title": "스크린에 피어나다 · 류이페이",
+        "description": "제공된 스카프 초상 회전 영상을 재구성한 배우 류이페이의 3D 예술 표현입니다. 본인 스캔이나 기록 영상이 아니며 영상 생성 출처는 독립적으로 확인되지 않았습니다."
+      }
+    },
+    "personId": "liu-yifei",
+    "birthYear": 1987,
+    "person": {
+      "sources": [
+        {
+          "title": "Disney · Mulan (2020), official cast",
+          "url": "https://movies.disney.com/mulan-2020"
+        },
+        {
+          "title": "WeTV · 刘亦菲谈梦华录赵盼儿",
+          "url": "https://wetv.vip/zh-cn/play/o5fcepqss9muv1v/f0042cv7vzz-BTS%3A_Liu_Yifei_Introduces_Her_Character_Zhao_Paner_%7C_A_Dream_of_Splendor"
+        },
+        {
+          "title": "央视网 · 刘亦菲谈黄亦玫",
+          "url": "https://culture-travel.cctv.com/2024/07/08/VIDEi8pVv87wCAgtZfVKgfXO240708.shtml"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "演员刘亦菲，创作横跨古装、都市与国际电影。以具体角色与作品呈现其表演历程，珍视影视创作中的团队协作。",
+          "achievements": [
+            {
+              "title": "主演花木兰，演绎中国传奇人物",
+              "detail": "在迪士尼2020年真人电影《花木兰》中饰演主角花木兰，将这一中国传奇人物呈现给国际观众。影片是导演、演员及制作团队共同完成的影视改编。"
+            },
+            {
+              "title": "塑造赵盼儿，呈现女性自立与成长",
+              "detail": "在《梦华录》中饰演赵盼儿，与主创团队共同塑造面对困境、经营事业并守护友情的人物，探索古装叙事中的女性自立与情感表达。"
+            },
+            {
+              "title": "饰演黄亦玫，拓展都市女性角色",
+              "detail": "在2024年电视剧《玫瑰的故事》中饰演黄亦玫，展现人物在事业、爱情与家庭中的不同人生阶段，以角色成长探索自我选择与独立。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "Actor Liu Yifei works across period dramas, contemporary television and international cinema. Her screen career is presented through specific roles and the collaborative work behind them.",
+          "achievements": [
+            {
+              "title": "Played Mulan for an international audience",
+              "detail": "Portrayed the title character in Disney's 2020 live-action Mulan, bringing a Chinese legendary heroine to international screens in a collaborative film adaptation."
+            },
+            {
+              "title": "Portrayed Zhao Pan'er in A Dream of Splendor",
+              "detail": "Worked with the creative team to portray a woman building a business and sustaining friendships through adversity, exploring independence and emotional growth in a period setting."
+            },
+            {
+              "title": "Explored adulthood through Huang Yimei",
+              "detail": "Played Huang Yimei in the 2024 series The Tale of Rose, portraying different stages of work, relationships and family life, with attention to personal choice and independence."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "時代劇、現代ドラマ、国際映画で活動する俳優・劉亦菲。具体的な役柄を通じて、制作陣との協働による表現の歩みを紹介します。",
+          "achievements": [
+            {
+              "title": "ムーラン役で中国の伝説を国際映画に",
+              "detail": "ディズニーの2020年実写映画『ムーラン』で主人公を演じました。中国の伝説のヒロインを、監督・出演者・制作陣の協働によって国際的な観客へ届けた作品です。"
+            },
+            {
+              "title": "夢華録の趙盼児に描く自立と成長",
+              "detail": "『夢華録』で趙盼児を演じ、困難のなかで商いを営み友情を守る女性の姿を制作陣とともに表現しました。時代劇を通して自立や感情の成長に取り組んでいます。"
+            },
+            {
+              "title": "黄亦玫役で現代女性の人生を表現",
+              "detail": "2024年の『玫瑰的故事』で黄亦玫を演じました。仕事、恋愛、家庭における人生の変化を通じて、自分で選び、独立して生きる過程を描きました。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "배우 류이페이는 시대극, 현대 드라마, 국제 영화에서 활동합니다. 구체적인 배역과 제작진의 협업을 통해 연기 여정을 소개합니다.",
+          "achievements": [
+            {
+              "title": "뮬란을 통해 중국 전설을 국제 무대에",
+              "detail": "디즈니의 2020년 실사 영화 뮬란에서 주인공을 연기했습니다. 중국 전설의 여성 인물을 감독·배우·제작진이 함께 재해석해 국제 관객에게 선보인 작품입니다."
+            },
+            {
+              "title": "몽화록의 자오판얼로 자립과 성장 표현",
+              "detail": "몽화록에서 자오판얼을 맡아 역경 속에서도 사업을 일구고 우정을 지키는 여성을 제작진과 함께 표현했습니다. 시대극 안에서 여성의 자립과 감정의 성장을 탐구합니다."
+            },
+            {
+              "title": "황이메이로 현대 여성의 삶을 확장",
+              "detail": "2024년 드라마 매괴적고사에서 황이메이를 연기하며 일, 사랑, 가족 속 여러 삶의 단계를 표현했습니다. 인물의 성장을 통해 선택과 독립을 그렸습니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "以用户提供的围巾肖像环绕视频重建，向演员刘亦菲致意。这是三维艺术展示，不是本人扫描或纪实影像；视频的生成来源未经独立核验。",
+    "file": "sog/portrait-liu-yifei.sog",
+    "assetBytes": 2173570,
+    "assetSha256": "0a4d2d7f78511cda989a43b6cef9dc540b1e2fc9dfa07d282e58ff4763e2de1c",
+    "poster": "sog/portrait-liu-yifei.png",
+    "posterSha256": "08bd3625ce2a1a5d629715704aaaa67f3799a5ae0a30741d663cd15d7fa44c57"
+  }
+]
