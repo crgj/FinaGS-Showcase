@@ -1,9 +1,9 @@
-import * as pc from "./vendor/playcanvas.mjs";
-import { synchronizeSort } from "./synchronized-sort.js";
-import { configureSplatSampling } from "./splat-material.js";
-import { readScene } from "./scene-source.js";
-import { viewerSession } from "./viewer-session.js";
-import { createRotationPause } from "./rotation-pause.js";
+import * as pc from "./vendor/playcanvas.mjs?v=12c3ac022d95ab5c";
+import { synchronizeSort } from "./synchronized-sort.js?v=12c3ac022d95ab5c";
+import { configureSplatSampling } from "./splat-material.js?v=12c3ac022d95ab5c";
+import { readScene } from "./scene-source.js?v=12c3ac022d95ab5c";
+import { viewerSession } from "./viewer-session.js?v=12c3ac022d95ab5c";
+import { createRotationPause } from "./rotation-pause.js?v=12c3ac022d95ab5c";
 let loadSequence = 0;
 export async function createViewer(canvas, url, signal, view) {
   const rotationPause=createRotationPause();
@@ -221,7 +221,7 @@ export async function createViewer(canvas, url, signal, view) {
     return {
       async diagnose() {
         const saved={yaw,pitch,spin};spin=false;
-        try {const {diagnoseFrames}=await import("./frame-diagnostics.js");
+        try {const {diagnoseFrames}=await import("./frame-diagnostics.js?v=12c3ac022d95ab5c");
           const result=await diagnoseFrames(app,canvas,offset=>{yaw=saved.yaw+offset;update(0);synchronized?.refresh();});
           return {backend:device.isWebGPU?"WebGPU":"WebGL2",synchronization:synchronized?.snapshot(),...result};
         }finally{yaw=saved.yaw;pitch=saved.pitch;spin=saved.spin;update(0);}

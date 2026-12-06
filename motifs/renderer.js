@@ -1,4 +1,4 @@
-import { compiledMotifs as personMotifs } from "./samples.js";
+import { compiledMotifs as personMotifs } from "./samples.js?v=12c3ac022d95ab5c";
 function compile(drawing){
   const samples=drawing.samples;
   if(!samples)throw Error("Rebuild showcase to sample new background paths");

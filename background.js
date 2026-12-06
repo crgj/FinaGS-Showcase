@@ -1,5 +1,5 @@
 // Decorative particles are separate from the measured 3D scene.
-import { createMotifPainter } from "./motifs/renderer.js";
+import { createMotifPainter } from "./motifs/renderer.js?v=12c3ac022d95ab5c";
 const canvas = document.getElementById("particles"),
   ctx = canvas.getContext("2d");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");

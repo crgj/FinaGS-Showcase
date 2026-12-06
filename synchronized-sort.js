@@ -1,4 +1,4 @@
-import * as pc from "./vendor/playcanvas.mjs";
+import * as pc from "./vendor/playcanvas.mjs?v=12c3ac022d95ab5c";
 // Admit a camera pose only when the previous pose's order has been displayed.
 // Worker sorting and framebuffer presentation share one pose; no splats are edited.
 export function synchronizeSort(app,entity,camera){

@@ -1,4 +1,4 @@
-import {paintMorphParticles} from './particle-morph.js';
+import {paintMorphParticles} from './particle-morph.js?v=12c3ac022d95ab5c';
 export function particleSprite(surface) {
   surface.width = surface.height = 24;
   const ctx = surface.getContext("2d");
