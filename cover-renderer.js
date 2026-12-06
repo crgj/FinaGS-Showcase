@@ -1,5 +1,5 @@
-import { createViewer } from "./viewer.js?v=8d42fd3fa3af7d4d";
-import { t } from "./i18n.js?v=8d42fd3fa3af7d4d";
+import { createViewer } from "./viewer.js?v=8eba900599215921";
+import { t } from "./i18n.js?v=8eba900599215921";
 const angles = { "zhu-yuanzhang": -.06, "yuan-longping": .1, "lin-huiyin": 0, "jiao-yulu": -.3, "zhou-enlai": -.12, "wang-daheng": .08, "mei-lanfang": 0 };
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 async function waitForPortrait(canvas) {
@@ -15,7 +15,7 @@ async function waitForPortrait(canvas) {
   throw Error("Cover rendering did not produce a visible portrait");
 }
 export async function renderAlbumCovers(scenes, draft, progress, compare=false) {
-  const framing = draft ? null : await fetch("./cover-framing.json?v=8d42fd3fa3af7d4d").then(r=>{
+  const framing = draft ? null : await fetch("./cover-framing.json?v=8eba900599215921").then(r=>{
     if(!r.ok)throw Error("Prepare cover framing before rendering final covers");return r.json();
   });
   const stage=document.createElement("div");

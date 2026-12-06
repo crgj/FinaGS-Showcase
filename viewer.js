@@ -1,10 +1,10 @@
-import * as pc from "./vendor/playcanvas.mjs?v=8d42fd3fa3af7d4d";
-import { synchronizeSort } from "./synchronized-sort.js?v=8d42fd3fa3af7d4d";
-import { configureSplatSampling } from "./splat-material.js?v=8d42fd3fa3af7d4d";
-import { readScene } from "./scene-source.js?v=8d42fd3fa3af7d4d";
-import { viewerSession } from "./viewer-session.js?v=8d42fd3fa3af7d4d";
-import { createRotationPause } from "./rotation-pause.js?v=8d42fd3fa3af7d4d";
-import { createPortraitOrbit } from "./portrait-orbit.js?v=8d42fd3fa3af7d4d";
+import * as pc from "./vendor/playcanvas.mjs?v=8eba900599215921";
+import { synchronizeSort } from "./synchronized-sort.js?v=8eba900599215921";
+import { configureSplatSampling } from "./splat-material.js?v=8eba900599215921";
+import { readScene } from "./scene-source.js?v=8eba900599215921";
+import { viewerSession } from "./viewer-session.js?v=8eba900599215921";
+import { createRotationPause } from "./rotation-pause.js?v=8eba900599215921";
+import { createPortraitOrbit } from "./portrait-orbit.js?v=8eba900599215921";
 let loadSequence = 0;
 export async function createViewer(canvas, url, signal, view) {
   const rotationPause=createRotationPause();
@@ -226,7 +226,7 @@ export async function createViewer(canvas, url, signal, view) {
     return {
       async diagnose() {
         const saved={yaw,pitch,spin};spin=false;
-        try {const {diagnoseFrames}=await import("./frame-diagnostics.js?v=8d42fd3fa3af7d4d");
+        try {const {diagnoseFrames}=await import("./frame-diagnostics.js?v=8eba900599215921");
           const result=await diagnoseFrames(app,canvas,offset=>{yaw=saved.yaw+offset;update(0);synchronized?.refresh();});
           return {backend:device.isWebGPU?"WebGPU":"WebGL2",synchronization:synchronized?.snapshot(),...result};
         }finally{yaw=saved.yaw;pitch=saved.pitch;spin=saved.spin;update(0);}
