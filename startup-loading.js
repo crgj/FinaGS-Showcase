@@ -1,4 +1,4 @@
-import {createStartupHalo} from './startup-halo-field.js?v=12c3ac022d95ab5c';
+import {createStartupHalo} from './startup-halo-field.js?v=c76f914156800d38';
 const copy={
   zh:{catalog:'正在读取相册',read:'正在读取三维人物',prepare:'正在准备三维场景',ready:'即将进入相册',failed:'加载未完成，请重试',retry:'重新加载',hint:'移动鼠标，让微光在指尖晕开'},
   en:{catalog:'Loading collection',read:'Loading 3D portrait',prepare:'Preparing the 3D scene',ready:'Opening the collection',failed:'Loading failed. Please try again.',retry:'Reload',hint:'Move the cursor to stir the light'},
@@ -24,7 +24,7 @@ function tick(time=performance.now()){
 try{
   if(!canvas.transferControlToOffscreen||typeof Worker==='undefined')fallback();
   else{
-    worker=new Worker(new URL('./startup-halo.worker.js?v=12c3ac022d95ab5c',import.meta.url),{type:'module'});
+    worker=new Worker(new URL('./startup-halo.worker.js?v=c76f914156800d38',import.meta.url),{type:'module'});
     const offscreen=canvas.transferControlToOffscreen();worker.postMessage({type:'init',canvas:offscreen,state:dimensions()},[offscreen]);worker.onerror=fallback;
   }
 }catch{fallback();}

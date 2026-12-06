@@ -18,8 +18,8 @@
     "display": {
       "mode": "bust",
       "palette": [
-        "#57305d",
-        "#b67948"
+        "#393b69",
+        "#97775b"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -165,8 +165,8 @@
     "display": {
       "mode": "portrait",
       "palette": [
-        "#33293f",
-        "#ab826e"
+        "#24545c",
+        "#967767"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -307,8 +307,8 @@
       "framing": 0.68,
       "targetHeight": 0.14,
       "palette": [
-        "#243b51",
-        "#9c765d"
+        "#334e55",
+        "#a08c67"
       ],
       "edgeFade": true
     },
@@ -456,8 +456,8 @@
     "display": {
       "mode": "portrait",
       "palette": [
-        "#263f45",
-        "#987956"
+        "#3b5352",
+        "#a58b73"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -611,8 +611,8 @@
     "display": {
       "mode": "portrait",
       "palette": [
-        "#28334c",
-        "#b4a078"
+        "#514960",
+        "#a58a62"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -762,8 +762,8 @@
     "display": {
       "mode": "portrait",
       "palette": [
-        "#3b4030",
-        "#9a7450"
+        "#365057",
+        "#9a7d5c"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -913,8 +913,8 @@
     "display": {
       "mode": "bust",
       "palette": [
-        "#263e35",
-        "#a8844f"
+        "#31534e",
+        "#a08b58"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -1060,8 +1060,8 @@
     "display": {
       "mode": "portrait",
       "palette": [
-        "#182e4c",
-        "#71aab4"
+        "#595044",
+        "#697c9c"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -1207,8 +1207,8 @@
     "display": {
       "mode": "portrait",
       "palette": [
-        "#343242",
-        "#b88b7c"
+        "#315153",
+        "#ab827e"
       ],
       "edgeFade": true,
       "framing": 0.64,
@@ -1362,8 +1362,8 @@
     "display": {
       "mode": "portrait",
       "palette": [
-        "#273848",
-        "#a18d9e"
+        "#62504b",
+        "#8495a6"
       ],
       "edgeFade": true,
       "framing": 0.64,

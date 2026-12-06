@@ -1,4 +1,4 @@
-import {createStartupHalo} from './startup-halo-field.js?v=12c3ac022d95ab5c';
+import {createStartupHalo} from './startup-halo-field.js?v=c76f914156800d38';
 let field,state,clock=0,timer,running=false;
 function frame(){
   if(!running)return;

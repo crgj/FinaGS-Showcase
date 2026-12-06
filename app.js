@@ -1,13 +1,13 @@
-import { t, setLanguage, currentLanguage, sceneText } from "./i18n.js?v=12c3ac022d95ab5c";
-import { reveal, applyDisplay } from "./transitions.js?v=12c3ac022d95ab5c";
-import { fitCopy } from "./layout.js?v=12c3ac022d95ab5c";
-import { renderTitle, renderDescription } from "./typography.js?v=12c3ac022d95ab5c";
-import { renderProfile } from "./profile.js?v=12c3ac022d95ab5c";
-import { createAlbumScroller } from "./album-scroller.js?v=12c3ac022d95ab5c";
-import { createSceneLoading } from "./scene-loading.js?v=12c3ac022d95ab5c";
-import { createSiteInfo } from "./site-info.js?v=12c3ac022d95ab5c";
-import { startup } from "./startup-loading.js?v=12c3ac022d95ab5c";
-import {createAppearanceSwitcher,collectionScenes} from './appearance-switcher.js?v=12c3ac022d95ab5c';
+import { t, setLanguage, currentLanguage, sceneText } from "./i18n.js?v=c76f914156800d38";
+import { reveal, applyDisplay } from "./transitions.js?v=c76f914156800d38";
+import { fitCopy } from "./layout.js?v=c76f914156800d38";
+import { renderTitle, renderDescription } from "./typography.js?v=c76f914156800d38";
+import { renderProfile } from "./profile.js?v=c76f914156800d38";
+import { createAlbumScroller } from "./album-scroller.js?v=c76f914156800d38";
+import { createSceneLoading } from "./scene-loading.js?v=c76f914156800d38";
+import { createSiteInfo } from "./site-info.js?v=c76f914156800d38";
+import { startup } from "./startup-loading.js?v=c76f914156800d38";
+import {createAppearanceSwitcher,collectionScenes} from './appearance-switcher.js?v=c76f914156800d38';
 const $ = (id) => document.getElementById(id);
 const album = createAlbumScroller($("grid"), $("album-up"), $("album-down"));
 const loading = createSceneLoading($("viewer"), $("canvas"));
@@ -128,7 +128,7 @@ async function route() {
   reveal(document.querySelector(".stage-copy"));
   status("");
   try {
-    const { createViewer } = await import("./viewer.js?v=12c3ac022d95ab5c");
+    const { createViewer } = await import("./viewer.js?v=c76f914156800d38");
     if (token !== generation) return;
     pending = new AbortController();
     const viewer = await createViewer($("canvas"), `${scene.file}?v=${scene.assetSha256 || ""}`, pending.signal, {
@@ -211,7 +211,7 @@ if (new URLSearchParams(location.search).has("author")) {
   const compare=document.createElement("button");compare.textContent="渲染路径对照";$("reset").parentNode.append(compare);
   compare.onclick=async()=>{
     if(!active)return;compare.disabled=true;active.rotate(false);
-    try{const {renderAlbumCovers}=await import("./cover-renderer.js?v=12c3ac022d95ab5c");await renderAlbumCovers(scenes.filter(s=>s.id===selectedId),true,(i,n)=>compare.textContent=`路径对照 ${i}/${n}`,true);}
+    try{const {renderAlbumCovers}=await import("./cover-renderer.js?v=c76f914156800d38");await renderAlbumCovers(scenes.filter(s=>s.id===selectedId),true,(i,n)=>compare.textContent=`路径对照 ${i}/${n}`,true);}
     catch(e){compare.textContent="路径对照失败";console.error(e);}finally{compare.disabled=false;}
   };
   const diagnose=document.createElement("button");diagnose.textContent="画面诊断 · 8s";
@@ -250,7 +250,7 @@ if (new URLSearchParams(location.search).has("author")) {
       button.disabled=true;active?.rotate(false);$("rotate").setAttribute("aria-pressed","false");
       let failed=false;
       try {
-        const {renderAlbumCovers}=await import("./cover-renderer.js?v=12c3ac022d95ab5c");
+        const {renderAlbumCovers}=await import("./cover-renderer.js?v=c76f914156800d38");
         const subset=new URLSearchParams(location.search).get("cover")==="current"?scenes.filter(s=>s.id===selectedId):scenes;
         await renderAlbumCovers(subset,draft,(i,n)=>button.textContent=`${t(key)} ${i}/${n}`);
       } catch(error) { console.error(error);failed=true; }
@@ -261,7 +261,7 @@ if (new URLSearchParams(location.search).has("author")) {
 addEventListener("hashchange", route);
 setLanguage(currentLanguage());
 try {
-  const response = await fetch("./scenes.json?v=12c3ac022d95ab5c");
+  const response = await fetch("./scenes.json?v=c76f914156800d38");
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   scenes = await response.json();
   $("empty").hidden = scenes.length > 0;

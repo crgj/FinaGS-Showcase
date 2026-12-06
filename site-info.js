@@ -1,4 +1,4 @@
-import { siteInfoCopy, social } from "./site-info-content.js?v=12c3ac022d95ab5c";
+import { siteInfoCopy, social } from "./site-info-content.js?v=c76f914156800d38";
 export function createSiteInfo(onLanguage) {
   const trigger=document.getElementById("technology-open");
   const dialog=document.createElement("dialog");dialog.id="site-info-dialog";dialog.setAttribute("aria-labelledby","site-info-title");

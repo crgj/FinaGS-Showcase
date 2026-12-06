@@ -1,4 +1,4 @@
-import { setBackgroundScene } from "./background.js?v=12c3ac022d95ab5c";
+import { setBackgroundScene } from "./background.js?v=c76f914156800d38";
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 export async function fadeOut(element) {
   if (reduced.matches) return;

@@ -1,4 +1,4 @@
-import { t } from "./i18n.js?v=12c3ac022d95ab5c";
+import { t } from "./i18n.js?v=c76f914156800d38";
 export function renderProfile(scene, language) {
   const content = scene?.person?.translations?.[language];
   const section = document.getElementById("person-contributions"),
