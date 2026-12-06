@@ -1,4 +1,4 @@
-import * as pc from "./vendor/playcanvas.mjs?v=c76f914156800d38";
+import * as pc from "./vendor/playcanvas.mjs?v=8d42fd3fa3af7d4d";
 // Keep the normal viewer's graphics context and compiled shaders across scenes.
 // Offscreen cover renderers retain isolated lifetimes.
 const sessions = new WeakMap();

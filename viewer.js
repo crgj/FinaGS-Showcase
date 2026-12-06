@@ -1,12 +1,14 @@
-import * as pc from "./vendor/playcanvas.mjs?v=c76f914156800d38";
-import { synchronizeSort } from "./synchronized-sort.js?v=c76f914156800d38";
-import { configureSplatSampling } from "./splat-material.js?v=c76f914156800d38";
-import { readScene } from "./scene-source.js?v=c76f914156800d38";
-import { viewerSession } from "./viewer-session.js?v=c76f914156800d38";
-import { createRotationPause } from "./rotation-pause.js?v=c76f914156800d38";
+import * as pc from "./vendor/playcanvas.mjs?v=8d42fd3fa3af7d4d";
+import { synchronizeSort } from "./synchronized-sort.js?v=8d42fd3fa3af7d4d";
+import { configureSplatSampling } from "./splat-material.js?v=8d42fd3fa3af7d4d";
+import { readScene } from "./scene-source.js?v=8d42fd3fa3af7d4d";
+import { viewerSession } from "./viewer-session.js?v=8d42fd3fa3af7d4d";
+import { createRotationPause } from "./rotation-pause.js?v=8d42fd3fa3af7d4d";
+import { createPortraitOrbit } from "./portrait-orbit.js?v=8d42fd3fa3af7d4d";
 let loadSequence = 0;
 export async function createViewer(canvas, url, signal, view) {
   const rotationPause=createRotationPause();
+  const portraitOrbit=createPortraitOrbit();
   let rotationState;
   const contents = await readScene(url, signal, view?.onProgress, view?.assetBytes);
   view?.onStage?.("downloaded");
@@ -142,8 +144,11 @@ export async function createViewer(canvas, url, signal, view) {
     camera.camera.farClip = radius * 1000;
     function update(dt) {
       const state=spin?rotationPause.state():"off";
-      if(state!==rotationState){rotationState=state;view?.onRotationState?.(state);}
-      if (spin && rotationPause.allowsRotation()) yaw += dt * 0.12;
+      if(state!==rotationState){
+        if(state==='running')portraitOrbit.restart(yaw,pitch);
+        rotationState=state;view?.onRotationState?.(state);
+      }
+      if (spin && rotationPause.allowsRotation()) ({yaw,pitch}=portraitOrbit.step(dt));
       const offset = outward
         .clone()
         .mulScalar(Math.cos(pitch) * Math.cos(yaw))
@@ -221,7 +226,7 @@ export async function createViewer(canvas, url, signal, view) {
     return {
       async diagnose() {
         const saved={yaw,pitch,spin};spin=false;
-        try {const {diagnoseFrames}=await import("./frame-diagnostics.js?v=c76f914156800d38");
+        try {const {diagnoseFrames}=await import("./frame-diagnostics.js?v=8d42fd3fa3af7d4d");
           const result=await diagnoseFrames(app,canvas,offset=>{yaw=saved.yaw+offset;update(0);synchronized?.refresh();});
           return {backend:device.isWebGPU?"WebGPU":"WebGL2",synchronization:synchronized?.snapshot(),...result};
         }finally{yaw=saved.yaw;pitch=saved.pitch;spin=saved.spin;update(0);}
@@ -268,9 +273,11 @@ export async function createViewer(canvas, url, signal, view) {
         center.copy(originalCenter);
         yaw = 0;
         pitch = 0;
+        portraitOrbit.restart();
         distance = fitDistance();
       },
       rotate(value) {
+        if(value&&!spin)portraitOrbit.restart(yaw,pitch);
         spin = value;
       },
       destroy() {

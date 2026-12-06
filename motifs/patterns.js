@@ -1,7 +1,7 @@
-import { lankaoOutline } from "./lankao-outline.js?v=c76f914156800d38";
+import { lankaoOutline } from "./lankao-outline.js?v=8d42fd3fa3af7d4d";
 import { pavilion, bridgePanorama, timberSection, ricePanicles, fieldContours,
   paulownia, opticalBench, prismSpectrum, operaFan, waterSleeves, plumBranch, peaceDove,
-  wheatHeads, cityWall, conferenceTable, neuralConnections, processorCircuit,cinemaReel,filmRibbon,magnoliaBranch } from "./illustrations.js?v=c76f914156800d38";
+  wheatHeads, cityWall, conferenceTable, neuralConnections, processorCircuit,cinemaReel,filmRibbon,magnoliaBranch } from "./illustrations.js?v=8d42fd3fa3af7d4d";
 // Large narrative drawings and softer supporting details; every path is text-free.
 const mural=(main,landscape,detail,accent)=>[
   {path:main,placement:[.47,.42,.33,-.035],opacity:1},

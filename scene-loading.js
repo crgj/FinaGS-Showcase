@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=c76f914156800d38";
-import { paintParticles, particleSprite } from "./scene-particle-field.js?v=c76f914156800d38";
-import {portraitParticles,correspondParticles} from './particle-morph.js?v=c76f914156800d38';
+import { t } from "./i18n.js?v=8d42fd3fa3af7d4d";
+import { paintParticles, particleSprite } from "./scene-particle-field.js?v=8d42fd3fa3af7d4d";
+import {portraitParticles,correspondParticles} from './particle-morph.js?v=8d42fd3fa3af7d4d';
 // Decorative particles sample real rendered previews; never alter model data.
 export function createSceneLoading(viewer, liveCanvas) {
   const layer = document.createElement("div");
@@ -15,7 +15,7 @@ export function createSceneLoading(viewer, liveCanvas) {
     ctx=canvas.getContext("2d");layer.dataset.engine="main";
   }
   try {if(canvas.transferControlToOffscreen && typeof Worker!=="undefined") {
-    worker=new Worker(new URL("./scene-particles.worker.js?v=c76f914156800d38",import.meta.url),{type:"module"});
+    worker=new Worker(new URL("./scene-particles.worker.js?v=8d42fd3fa3af7d4d",import.meta.url),{type:"module"});
     const offscreen=canvas.transferControlToOffscreen();transferred=true;
     worker.postMessage({type:"init",canvas:offscreen},[offscreen]);
     worker.onerror=mainThreadFallback;
