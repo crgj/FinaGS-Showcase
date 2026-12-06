@@ -1,3 +1,4 @@
+import {paintMorphParticles} from './particle-morph.js';
 export function particleSprite(surface) {
   surface.width = surface.height = 24;
   const ctx = surface.getContext("2d");
@@ -13,6 +14,7 @@ export function paintParticles(ctx, sprite, points, state) {
     canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
   }
   ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,w,h);
+  if(state.morph){paintMorphParticles(ctx,points,state);return;}
   const gather=reduced?1:1-Math.exp(-Math.min(dt,50)/(finishing?95:420));
   const spread=finishing?0:.07*(1-fraction*.8);
   for(const p of points) {

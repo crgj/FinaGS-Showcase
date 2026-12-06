@@ -1,0 +1,20 @@
+body[data-startup=loading] > header,body[data-startup=loading] > main {visibility:hidden;pointer-events:none;}
+#startup-loading {position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:#100e18;color:#f1eaf1;font-family:system-ui,sans-serif;transition:opacity .55s ease;isolation:isolate;}
+#startup-loading[hidden] {display:none;}
+#startup-loading.is-complete {opacity:0;pointer-events:none;}
+#startup-loading canvas {position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;}
+.startup-aura {position:absolute;width:55vmin;aspect-ratio:1;border-radius:50%;filter:blur(65px);background:radial-gradient(ellipse,#a66bc32b,#5482ab17 48%,transparent 70%);animation:startup-orbit 9s ease-in-out infinite alternate;z-index:-1;}
+.startup-center {width:min(280px,68vw);text-align:center;}
+.startup-brand {font-size:clamp(38px,6vw,66px);font-weight:650;letter-spacing:-.065em;line-height:1.2;margin-bottom:31px;}
+.startup-brand span {font-weight:300;}
+.startup-brand i {display:inline-block;width:7px;height:7px;background:#dbad8d;border-radius:50%;margin-left:8px;vertical-align:baseline;box-shadow:0 0 24px #deac9360;}
+.startup-label {font-size:12px;letter-spacing:.12em;margin:0 0 16px;color:#d4c3d7;line-height:1.8;}
+.startup-progress {height:1px;background:#ffffff15;overflow:hidden;width:160px;margin:auto;}
+.startup-progress::after {content:'';display:block;width:var(--startup-progress,35%);height:100%;background:linear-gradient(90deg,#bfa5d2,#eed5bd);animation:startup-read 1.9s ease-in-out infinite;}
+.startup-progress.is-determinate::after {animation:none;transition:width .15s;}
+.startup-detail {height:18px;font-size:10px;letter-spacing:.08em;opacity:.45;margin:11px 0 0;font-variant-numeric:tabular-nums;}
+.startup-hint {position:absolute;bottom:8%;left:20px;right:20px;text-align:center;font-size:10px;letter-spacing:.14em;color:#b1a1bc80;}
+.startup-center button {border:1px solid #e2c8dc40;border-radius:20px;color:inherit;background:#d6bfd016;padding:9px 19px;margin-top:16px;cursor:pointer;}
+@keyframes startup-orbit {to{transform:translate(8vmin,-5vmin) scale(1.2);opacity:.55;}}
+@keyframes startup-read {0%{transform:translateX(-110%);opacity:.3;}50%{opacity:1;}100%{transform:translateX(400%);opacity:.3;}}
+@media(prefers-reduced-motion:reduce){.startup-aura,.startup-progress::after{animation:none;}#startup-loading,.startup-progress.is-determinate::after{transition:none;}}

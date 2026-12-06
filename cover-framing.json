@@ -104,6 +104,17 @@
       "yaw": 0,
       "method": "frontal-consensus",
       "png_sha256": "1efe631b0234ddfc95317b608d0994dfea13d5cbc711e8029645611bb6cb5fc5"
+    },
+    "portrait-liu-bluegray": {
+      "face": {
+        "x": 0.5517578125,
+        "y": 0.33203125,
+        "height": 0.248046875
+      },
+      "assetSha256": "87c60c3996d557a534decca86ffbc266f96d76ee2b1b720abe847b7654897a9e",
+      "yaw": 0,
+      "method": "frontal-consensus",
+      "png_sha256": "67185e4c3ba97bc5b9e35380aeefc5f90be4df58798f1fb9358796efb20b31de"
     }
   }
 }

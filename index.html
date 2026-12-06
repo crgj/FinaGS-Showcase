@@ -9,21 +9,31 @@
       content="FinaGS — interactive Gaussian splat gallery"
     />
     <title>FinaGS · Spatial Gallery</title>
+    <style>body{margin:0;background:#100e18}body[data-startup=loading]>header,body[data-startup=loading]>main{visibility:hidden}#startup-loading{position:fixed;inset:0;z-index:1000;background:#100e18;color:#f1eaf1;display:grid;place-items:center;font-family:system-ui,sans-serif}#startup-loading[hidden]{display:none}.startup-center{text-align:center}.startup-brand{font-size:48px;letter-spacing:-3px}.startup-label{font-size:12px}</style>
+    <link rel="stylesheet" href="./startup-loading.css" />
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./typography.css" />
     <link rel="stylesheet" href="./profile.css" />
     <link rel="stylesheet" href="./album-scroller.css" />
     <link rel="stylesheet" href="./scene-loading.css" />
     <link rel="stylesheet" href="./site-info.css" />
+    <link rel="stylesheet" href="./appearance-switcher.css" />
   </head>
-  <body>
+  <body data-startup="loading" aria-busy="true">
+    <div id="startup-loading" role="status" aria-live="polite">
+      <canvas aria-hidden="true"></canvas><div class="startup-aura" aria-hidden="true"></div>
+      <div class="startup-center"><div class="startup-brand">Fina<span>GS</span><i></i></div><p class="startup-label">Loading</p><div class="startup-progress" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"></div><p class="startup-detail"></p><button type="button" hidden>重新加载</button></div>
+      <p class="startup-hint"></p>
+      <noscript>请启用 JavaScript 查看三维相册 / Enable JavaScript to view the gallery.</noscript>
+    </div>
+    <script type="module" src="./startup-loading.js"></script>
     <div class="ambient" aria-hidden="true">
       <div class="glow purple"></div>
       <div class="glow orange"></div>
       <div class="grain"></div>
       <canvas id="particles"></canvas>
     </div>
-    <header>
+    <header inert>
       <button class="brand" id="technology-open" type="button" aria-haspopup="dialog">Fina<span>GS</span><i></i></button>
       <nav>
         <span class="technology-caption"><strong data-i18n="technologySlogan">从 AI 影像，到可探索的三维</strong><small>AIGC × 3D Gaussian Splatting</small></span>
@@ -35,14 +45,11 @@
         ><button data-lang="ko" lang="ko">한국어</button>
       </div>
     </header>
-    <main>
+    <main inert>
       <section class="stage" id="stage">
         <div class="stage-copy">
-          <div class="eyebrow">THE SPATIAL COLLECTION</div>
-          <h1 id="hero-title">Form.<br />Light.<br /><em>Presence.</em></h1>
-          <p id="hero-description" data-i18n="intro">
-            影像凝结为空间，细节在转动间浮现。
-          </p>
+          <h1 id="hero-title"></h1>
+          <p id="hero-description"></p>
           <div class="scene-label">
             <span id="scene-number">FINAGS</span><span>GAUSSIAN SPLATTING</span>
           </div>
@@ -73,9 +80,8 @@
             </div>
           </div>
         </section>
-        <div class="stage-empty" id="stage-empty">
-          <div class="wire-sphere"></div>
-          <span>YOUR NEXT PERSPECTIVE</span>
+        <div class="stage-empty" id="stage-empty" hidden>
+          <span data-i18n="empty"></span>
         </div>
         <section
           id="collection"

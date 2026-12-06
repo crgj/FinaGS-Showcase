@@ -2,7 +2,7 @@
 
 [Open the interactive gallery](https://crgj.github.io/FinaGS-Showcase/)
 
-This repository contains only the static FinaGS showcase: the website, nine SOG models, genuine rendered thumbnails, multilingual profiles and local display assets. Native training code, original videos, checkpoints, weights and intermediate data are not included.
+This repository contains only the static FinaGS showcase: the website, SOG models, genuine rendered thumbnails, multilingual profiles and local display assets. Multiple looks of the same person share one collection entry. Native training code, original videos, checkpoints, weights and intermediate data are not included.
 
 The collection is ordered by the subjects' birth years. Chinese, English, Japanese and Korean are available. The FinaGS logo opens the technical introduction; the Xiaohongshu entry includes the creator's supplied QR code and profile link.
 

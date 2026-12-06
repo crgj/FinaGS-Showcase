@@ -17,7 +17,7 @@ self.onmessage=({data})=>{
     if(data.type==="finish") {
       points=data.points;state.finishing=performance.now();
     }
-    if(data.type==="stop"){running=false;clearTimeout(timer);}
+    if(data.type==="stop"){running=false;points=[];clearTimeout(timer);}
     if(data.type==="visibility") {
       running=data.visible;clearTimeout(timer);last=0;if(running)draw();
     }

@@ -6,9 +6,12 @@ import { renderProfile } from "./profile.js";
 import { createAlbumScroller } from "./album-scroller.js";
 import { createSceneLoading } from "./scene-loading.js";
 import { createSiteInfo } from "./site-info.js";
+import { startup } from "./startup-loading.js";
+import {createAppearanceSwitcher,collectionScenes} from './appearance-switcher.js';
 const $ = (id) => document.getElementById(id);
 const album = createAlbumScroller($("grid"), $("album-up"), $("album-down"));
 const loading = createSceneLoading($("viewer"), $("canvas"));
+const appearances=createAppearanceSwitcher($("viewer"));
 const siteInfo=createSiteInfo(value=>{
   setLanguage(value);const url=new URL(location.href);url.searchParams.set("lang",value);history.replaceState(null,"",url);text();
 });
@@ -30,9 +33,10 @@ function rotationHint(){
 }
 function text() {
   setLanguage(currentLanguage());
+  startup.language(currentLanguage());
   siteInfo.render(currentLanguage());
   rotationHint();
-  $("count").textContent = t("count", scenes.length);
+  $("count").textContent = t("count", collectionScenes(scenes).length);
   const selected = scenes.find((s) => s.id === selectedId);
   if (selected) {
     const copy = sceneText(selected);
@@ -49,18 +53,19 @@ function text() {
     document.title = `${copy.title} · FinaGS`;
   }
   renderProfile(selected, currentLanguage());
+  appearances.render(scenes,selected,currentLanguage());
   for (const card of $("grid").children) {
     const scene = scenes.find((s) => s.id === card.dataset.id);
     const copy = sceneText(scene);
     card.title = copy.title;
     card.setAttribute("aria-label", copy.title);
-    card.setAttribute("aria-current", String(scene.id === selectedId));
+    card.setAttribute("aria-current", String(scene.personId?scene.personId===selected?.personId:scene.id===selectedId));
     card.querySelector(".thumb-title").textContent = copy.title;
     const image = card.querySelector("img");
     if (image) image.alt = copy.title;
   }
   const selectedCard = [...$("grid").children].find(
-    (card) => card.dataset.id === selectedId,
+    (card) => card.getAttribute('aria-current')==='true',
   );
   album.reveal(selectedCard);
   if (statusKey) status(statusKey);
@@ -77,7 +82,11 @@ async function route() {
   const started=performance.now(),timings={};
   const stage=name=>{timings[name]=+(performance.now()-started).toFixed(1);if(token===generation)$("viewer").dataset.switchTimings=JSON.stringify(timings);};
   $("viewer").hidden = !scene;
-  const loadingToken = scene ? loading.start(scene) : (loading.stop(), null);
+  const previous=scenes.find(s=>s.id===selectedId);
+  const morph=!!(active&&previous?.appearance&&scene?.appearance&&previous.personId===scene.personId);
+  const resumeRotation=!morph||$("rotate").getAttribute('aria-pressed')==='true';
+  if(morph)active.rotate(false);
+  const loadingToken = scene ? loading.start(scene,{morph}) : (loading.stop(), null);
   stage("feedback");
   // Let the feedback paint before destroying a graphics context or decoding.
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
@@ -106,7 +115,7 @@ async function route() {
       $("album-error").hidden = false;
       $("album-error").textContent = t("notFound");
     }
-    return;
+    await startup.ready();return;
   }
   applyDisplay(scene);
   stage("background");
@@ -127,7 +136,7 @@ async function route() {
       assetBytes: scene.assetBytes,
       onStage:stage,
       onRotationState:state=>{if(token===generation){$("rotate").dataset.rotationState=state;rotationHint();}},
-      onProgress: value => loading.progress(loadingToken, value),
+      onProgress: value => {loading.progress(loadingToken,value);startup.progress(value);},
       mode: scene.display?.mode,
       framing: scene.display?.framing,
       targetHeight: scene.display?.targetHeight,
@@ -140,9 +149,10 @@ async function route() {
     active = viewer;
     stage("firstFrame");
     status("");
-    await loading.finish(loadingToken);
+    if(startup.active()){loading.stop();await startup.ready();}
+    else await loading.finish(loadingToken);
     if (token !== generation) return;
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (resumeRotation&&!matchMedia("(prefers-reduced-motion: reduce)").matches) {
       active.rotate(true);
       $("rotate").setAttribute("aria-pressed", "true");
     }
@@ -150,6 +160,7 @@ async function route() {
     if (token === generation) {
       loading.stop();
       status("failed");
+      startup.error();
       console.error(error);
     }
   }
@@ -254,7 +265,7 @@ try {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   scenes = await response.json();
   $("empty").hidden = scenes.length > 0;
-  for (const scene of scenes) {
+  for (const scene of collectionScenes(scenes)) {
     const card = document.createElement("a");
     card.className = "thumbnail";
     card.dataset.id = scene.id;
@@ -280,5 +291,6 @@ try {
 } catch (error) {
   $("album-error").hidden = false;
   $("album-error").textContent = t("albumFailed");
+  startup.error();
   console.error(error);
 }

@@ -45,6 +45,7 @@
     },
     "personId": "zhu-yuanzhang",
     "birthYear": 1328,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -191,6 +192,7 @@
     },
     "personId": "mei-lanfang",
     "birthYear": 1894,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -330,6 +332,7 @@
     },
     "personId": "zhou-enlai",
     "birthYear": 1898,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -480,6 +483,7 @@
     },
     "personId": "lin-huiyin",
     "birthYear": 1904,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -634,6 +638,7 @@
     },
     "personId": "wang-daheng",
     "birthYear": 1915,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -784,6 +789,7 @@
     },
     "personId": "jiao-yulu",
     "birthYear": 1922,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -934,6 +940,7 @@
     },
     "personId": "yuan-longping",
     "birthYear": 1930,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -1080,6 +1087,7 @@
     },
     "personId": "liang-wenfeng",
     "birthYear": 1985,
+    "appearance": null,
     "person": {
       "sources": [
         {
@@ -1226,6 +1234,15 @@
     },
     "personId": "liu-yifei",
     "birthYear": 1987,
+    "appearance": {
+      "order": 0,
+      "labels": {
+        "zh": "围巾肖像",
+        "en": "Scarf portrait",
+        "ja": "スカーフ",
+        "ko": "스카프 초상"
+      }
+    },
     "person": {
       "sources": [
         {
@@ -1318,5 +1335,160 @@
     "assetSha256": "0a4d2d7f78511cda989a43b6cef9dc540b1e2fc9dfa07d282e58ff4763e2de1c",
     "poster": "sog/portrait-liu-yifei.png",
     "posterSha256": "08bd3625ce2a1a5d629715704aaaa67f3799a5ae0a30741d663cd15d7fa44c57"
+  },
+  {
+    "id": "portrait-liu-bluegray",
+    "title": "Liu Yifei · A Life on Screen",
+    "subtitle": "",
+    "camera": {
+      "up": [
+        0.009200546496428263,
+        0.006814446084558945,
+        0.9999344544862567
+      ],
+      "back": [
+        -0.945563515081064,
+        -0.3252544564334771,
+        0.010916845593210933
+      ],
+      "fov": 13.47356001994773,
+      "distance": 9.705616055661634,
+      "target": [
+        0.0068774981190546924,
+        -0.01227795639269802,
+        0.2298879509071955
+      ]
+    },
+    "display": {
+      "mode": "portrait",
+      "palette": [
+        "#273848",
+        "#a18d9e"
+      ],
+      "edgeFade": true,
+      "framing": 0.64,
+      "targetHeight": 0
+    },
+    "i18n": {
+      "zh": {
+        "title": "光影芳华 · 刘亦菲",
+        "description": "由用户提供的刘亦菲蓝灰上衣环绕视频重建，为同一人物的另一款三维形象。作品是艺术化重建，视频生成来源未经独立核验。"
+      },
+      "en": {
+        "title": "Liu Yifei · A Life on Screen",
+        "description": "An alternate Liu Yifei portrait reconstructed from the supplied blue-gray outfit orbit video. An artistic reconstruction; the video's generation provenance has not been independently verified."
+      },
+      "ja": {
+        "title": "映像に咲く表現 · 劉亦菲",
+        "description": "提供された青灰色の衣装の周回映像から再構成した、劉亦菲の別の3D肖像です。芸術的再構成であり、映像の生成経緯は独立に検証していません。"
+      },
+      "ko": {
+        "title": "스크린에 피어나다 · 류이페이",
+        "description": "제공된 청회색 상의 회전 영상으로 재구성한 류이페이의 다른 3D 초상입니다. 예술적 재구성이며 영상 생성 출처는 독립적으로 확인되지 않았습니다."
+      }
+    },
+    "personId": "liu-yifei",
+    "birthYear": 1987,
+    "appearance": {
+      "order": 1,
+      "labels": {
+        "zh": "蓝灰上衣",
+        "en": "Blue-gray outfit",
+        "ja": "青灰色の衣装",
+        "ko": "청회색 상의"
+      }
+    },
+    "person": {
+      "sources": [
+        {
+          "title": "Disney · Mulan (2020), official cast",
+          "url": "https://movies.disney.com/mulan-2020"
+        },
+        {
+          "title": "WeTV · 刘亦菲谈梦华录赵盼儿",
+          "url": "https://wetv.vip/zh-cn/play/o5fcepqss9muv1v/f0042cv7vzz-BTS%3A_Liu_Yifei_Introduces_Her_Character_Zhao_Paner_%7C_A_Dream_of_Splendor"
+        },
+        {
+          "title": "央视网 · 刘亦菲谈黄亦玫",
+          "url": "https://culture-travel.cctv.com/2024/07/08/VIDEi8pVv87wCAgtZfVKgfXO240708.shtml"
+        }
+      ],
+      "translations": {
+        "zh": {
+          "summary": "演员刘亦菲，创作横跨古装、都市与国际电影。以具体角色与作品呈现其表演历程，珍视影视创作中的团队协作。",
+          "achievements": [
+            {
+              "title": "主演花木兰，演绎中国传奇人物",
+              "detail": "在迪士尼2020年真人电影《花木兰》中饰演主角花木兰，将这一中国传奇人物呈现给国际观众。影片是导演、演员及制作团队共同完成的影视改编。"
+            },
+            {
+              "title": "塑造赵盼儿，呈现女性自立与成长",
+              "detail": "在《梦华录》中饰演赵盼儿，与主创团队共同塑造面对困境、经营事业并守护友情的人物，探索古装叙事中的女性自立与情感表达。"
+            },
+            {
+              "title": "饰演黄亦玫，拓展都市女性角色",
+              "detail": "在2024年电视剧《玫瑰的故事》中饰演黄亦玫，展现人物在事业、爱情与家庭中的不同人生阶段，以角色成长探索自我选择与独立。"
+            }
+          ]
+        },
+        "en": {
+          "summary": "Actor Liu Yifei works across period dramas, contemporary television and international cinema. Her screen career is presented through specific roles and the collaborative work behind them.",
+          "achievements": [
+            {
+              "title": "Played Mulan for an international audience",
+              "detail": "Portrayed the title character in Disney's 2020 live-action Mulan, bringing a Chinese legendary heroine to international screens in a collaborative film adaptation."
+            },
+            {
+              "title": "Portrayed Zhao Pan'er in A Dream of Splendor",
+              "detail": "Worked with the creative team to portray a woman building a business and sustaining friendships through adversity, exploring independence and emotional growth in a period setting."
+            },
+            {
+              "title": "Explored adulthood through Huang Yimei",
+              "detail": "Played Huang Yimei in the 2024 series The Tale of Rose, portraying different stages of work, relationships and family life, with attention to personal choice and independence."
+            }
+          ]
+        },
+        "ja": {
+          "summary": "時代劇、現代ドラマ、国際映画で活動する俳優・劉亦菲。具体的な役柄を通じて、制作陣との協働による表現の歩みを紹介します。",
+          "achievements": [
+            {
+              "title": "ムーラン役で中国の伝説を国際映画に",
+              "detail": "ディズニーの2020年実写映画『ムーラン』で主人公を演じました。中国の伝説のヒロインを、監督・出演者・制作陣の協働によって国際的な観客へ届けた作品です。"
+            },
+            {
+              "title": "夢華録の趙盼児に描く自立と成長",
+              "detail": "『夢華録』で趙盼児を演じ、困難のなかで商いを営み友情を守る女性の姿を制作陣とともに表現しました。時代劇を通して自立や感情の成長に取り組んでいます。"
+            },
+            {
+              "title": "黄亦玫役で現代女性の人生を表現",
+              "detail": "2024年の『玫瑰的故事』で黄亦玫を演じました。仕事、恋愛、家庭における人生の変化を通じて、自分で選び、独立して生きる過程を描きました。"
+            }
+          ]
+        },
+        "ko": {
+          "summary": "배우 류이페이는 시대극, 현대 드라마, 국제 영화에서 활동합니다. 구체적인 배역과 제작진의 협업을 통해 연기 여정을 소개합니다.",
+          "achievements": [
+            {
+              "title": "뮬란을 통해 중국 전설을 국제 무대에",
+              "detail": "디즈니의 2020년 실사 영화 뮬란에서 주인공을 연기했습니다. 중국 전설의 여성 인물을 감독·배우·제작진이 함께 재해석해 국제 관객에게 선보인 작품입니다."
+            },
+            {
+              "title": "몽화록의 자오판얼로 자립과 성장 표현",
+              "detail": "몽화록에서 자오판얼을 맡아 역경 속에서도 사업을 일구고 우정을 지키는 여성을 제작진과 함께 표현했습니다. 시대극 안에서 여성의 자립과 감정의 성장을 탐구합니다."
+            },
+            {
+              "title": "황이메이로 현대 여성의 삶을 확장",
+              "detail": "2024년 드라마 매괴적고사에서 황이메이를 연기하며 일, 사랑, 가족 속 여러 삶의 단계를 표현했습니다. 인물의 성장을 통해 선택과 독립을 그렸습니다."
+            }
+          ]
+        }
+      }
+    },
+    "description": "由用户提供的刘亦菲蓝灰上衣环绕视频重建，为同一人物的另一款三维形象。作品是艺术化重建，视频生成来源未经独立核验。",
+    "file": "sog/portrait-liu-bluegray.sog",
+    "assetBytes": 1465911,
+    "assetSha256": "87c60c3996d557a534decca86ffbc266f96d76ee2b1b720abe847b7654897a9e",
+    "poster": "sog/portrait-liu-bluegray.png",
+    "posterSha256": "ac719301f7ff67a74d64f2086ec144f41dcb56d6c9308e6ccf811a0327516fbe"
   }
 ]
